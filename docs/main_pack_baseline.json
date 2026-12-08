@@ -1353,7 +1353,7 @@
       "version": 6,
       "rows": 129,
       "source_path": "src/db/character_skill_nodes_tables/atbe_lords.tsv",
-      "source_sha256": "68f489982c7e60d22ec2b9c33e531d49e2500ecde1b0fdba71f40bd7de0efa89"
+      "source_sha256": "87d72ecdf8aa69262d85e994a9b6c54418868f3afa86f69e1f9460880edb2054"
     },
     {
       "internal_path": "db/character_skill_nodes_tables/atbe_skill_dump",

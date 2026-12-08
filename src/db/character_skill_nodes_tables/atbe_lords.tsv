@@ -87,7 +87,7 @@ campaign_key	character_skill_key	faction_key	indent	key	tier	subculture	points_o
 	wh_main_skill_all_magic_all_07_earthing		3	stephen_skill_node_master_liche_nehekhara_magic_09	6		0	0	true
 	wh_main_skill_all_magic_all_08_power_drain		3	stephen_skill_node_master_liche_nehekhara_magic_10	7		0	0	true
 	wh_main_skill_all_magic_all_11_arcane_conduit		3	stephen_skill_node_master_liche_nehekhara_magic_11	10		0	4	true
-	wh2_dlc09_skill_tmb_nehekhara_lore_dummy_0_djafs_incantation_of_cursed_blades		8	stephen_skill_node_master_liche_nehekhara_magic_dummy	11		1	0	false
+	wh2_dlc09_skill_tmb_nehekhara_lore_dummy_0_djafs_neru		8	stephen_skill_node_master_liche_nehekhara_magic_dummy	11		1	0	false
 	stephen_skill_master_liche_light_mount_steed		0	stephen_skill_node_master_liche_light_mount_steed	0		0	0	true
 	stephen_skill_master_liche_light_mount_chariot		0	stephen_skill_node_master_liche_light_mount_chariot	1		0	0	true
 	stephen_skill_master_liche_light_mount_casket		0	stephen_skill_node_master_liche_light_mount_casket	2		0	0	true
