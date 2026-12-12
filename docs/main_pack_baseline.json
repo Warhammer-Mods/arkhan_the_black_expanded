@@ -1,12 +1,10 @@
 {
-  "date": "2026-10-31",
-  "baseline_file": "Discord attachment 1566187714234032188/arkhan_the_black_expanded.zip",
-  "archive_sha256": "c088e877d506b879d6e1a225516372af9a947a9c7ce4f3a66939481ea3d4e264",
-  "input_sha256": "8b5ef9b20b4153ed417c895e86b273d456126a51d4c2b064c9315ce6ca16982e",
-  "patched_sha256": "d4a98e364bb77d9da3ddec640e23a255b44713144c5c4f304ab1e776dc6e413b",
-  "input_game_files": 724,
-  "approved_game_files": 731,
-  "authorised_overlay": "Retain the already-requested Old World starting-centre fix in script/campaign/mod/arkhan_land_of_the_dead.lua. No missing game entries or DB rows restored.",
+  "date": "2026-12-08",
+  "baseline_file": "Steam Workshop 2852724610 / arkhan_the_black_expanded.pack",
+  "input_sha256": "feea858af2033b86be0d59b6b4aa13a1c337e5e4ceca03e4a77fa12b7fff54e4",
+  "input_game_files": 722,
+  "approved_game_files": 722,
+  "authorised_overlay": null,
   "editor_metadata_excluded": [
     "dependencies_manager_v2.rpfm_reserved",
     "notes.rpfm_reserved",
@@ -547,13 +545,13 @@
     },
     {
       "internal_path": "db/agent_subtypes_tables/atbe",
-      "sha256": "010eea6291e413c3f31c8df658ef1104f218ac8fe2b3b3df85230ec957ffb330",
-      "bytes": 4488,
+      "sha256": "bbfc87ec8266885f7058bb1b83a56b6c0494e978cd0c1e97574f73d98663d684",
+      "bytes": 4824,
       "format": "TSV",
       "version": 3,
       "rows": 19,
       "source_path": "src/db/agent_subtypes_tables/atbe.tsv",
-      "source_sha256": "3194d8968f0e56cc56fba21e38d8b00f9ca5c6d1bc4be2e3672c840e88afd132"
+      "source_sha256": "5822a6afaf29e9775a36bd2f5f3b5c74c98c7cfe70bd6d2d85442cf966d6a3ba"
     },
     {
       "internal_path": "db/agent_uniforms_tables/atbe",
@@ -777,7 +775,7 @@
     },
     {
       "internal_path": "db/building_chains_tables/atbe",
-      "sha256": "12fa7c39b3d3b493e64e88d34f3ddade2fa0b39a92e9fc7d5d41440afc71f3ba",
+      "sha256": "8a763d9e498a94bd377fbfd3ab8122df8342145467db64d9a4a1bdde48ffd69a",
       "bytes": 694,
       "format": "TSV",
       "version": 10,
@@ -807,17 +805,17 @@
     },
     {
       "internal_path": "db/building_effects_junction_tables/atb_effects",
-      "sha256": "e8d1da0ebbc06aba7fca5c5142af43e38cef2e6302f0fa3aabffe7cc20db92be",
-      "bytes": 16362,
+      "sha256": "4b57e07835c2dcb08d65d6b0e6e4e8d84d4ba1656cb2587c2b976501d66f9cd3",
+      "bytes": 17112,
       "format": "TSV",
       "version": 0,
-      "rows": 130,
+      "rows": 137,
       "source_path": "src/db/building_effects_junction_tables/atb_effects.tsv",
-      "source_sha256": "d36b4a4f72401165915e673880386d47d03d6065d9b08a0641c8291ead1167dc"
+      "source_sha256": "c33b40f43233955630ad4f2ea68f1be8ea9c4f17ac223c3fcd48ff2a148f51a9"
     },
     {
       "internal_path": "db/building_effects_junction_tables/atb_landmarks",
-      "sha256": "26f5fe2ae50a7fd411256ae44453dbce3bbbcee5549d6c6b46635910632d4d0b",
+      "sha256": "d9b424aa87462658686447d5fe7b4357d2be8bf417146a02d0918a5f01c429c4",
       "bytes": 351,
       "format": "TSV",
       "version": 0,
@@ -897,17 +895,17 @@
     },
     {
       "internal_path": "db/building_units_allowed_tables/atbe",
-      "sha256": "11a6fd3880f96a54b557457b8b0c458135f25d8601d28b365fbeec30646e2c15",
-      "bytes": 16119,
+      "sha256": "5d4ea6d243c5cb4f575889601acd4f09500e66b835ef8f182e520efff2eaddd3",
+      "bytes": 16995,
       "format": "TSV",
       "version": 4,
-      "rows": 141,
+      "rows": 149,
       "source_path": "src/db/building_units_allowed_tables/atbe.tsv",
-      "source_sha256": "0b053915e8d64c6cb3cda4936b6a4e15cc48bbe4f9ac8b2c1a98a3981e46238e"
+      "source_sha256": "a43229a821fcbec90858ccd8a93017c020df425af2b4264106875ab2e4f7f407"
     },
     {
       "internal_path": "db/building_units_allowed_tables/tk_units",
-      "sha256": "56215b780e33187e2c6fccfaf40d35443b4efe43e092306b43aaa88f5266ae9e",
+      "sha256": "67b75439fb01cc261a48b985a548df809785ee091ad3b885d98348b328e35249",
       "bytes": 86869,
       "format": "TSV",
       "version": 4,
@@ -947,23 +945,13 @@
     },
     {
       "internal_path": "db/cai_construction_system_building_values_tables/atbe",
-      "sha256": "2c09ee5f69f72ab48e8be5d3361d5d2b626dfa145a5a870d35df20351dde7f47",
+      "sha256": "9f606cabfe83ba85e0649e4393a19d0e645ebf6c39db94c199321e265209fc8f",
       "bytes": 1474,
       "format": "TSV",
       "version": 0,
       "rows": 11,
       "source_path": "src/db/cai_construction_system_building_values_tables/atbe.tsv",
-      "source_sha256": "b01d11860994ced3dd73911e7766647e7d159742bfb75eb09b012453dbd0f25e"
-    },
-    {
-      "internal_path": "db/cai_construction_system_synergies_tables/atbe",
-      "sha256": "2db85871c9df9538e079a747d27d34da6c0baf48df74f116c9c9f44c1662fe2c",
-      "bytes": 1429,
-      "format": "TSV",
-      "version": 1,
-      "rows": 4,
-      "source_path": "src/db/cai_construction_system_synergies_tables/atbe.tsv",
-      "source_sha256": "289ee4552fa86dba7202daaa8d17769e7b735fd399457914da050b9317ada5d7"
+      "source_sha256": "d79d8ddbd1d083cdd3441546dcfbaf4ae6b10db7630351878ab25181c99a213f"
     },
     {
       "internal_path": "db/cai_construction_system_unblocking_buildings_tables/atbe",
@@ -1187,13 +1175,13 @@
     },
     {
       "internal_path": "db/cdir_military_generator_unit_qualities_tables/atbe",
-      "sha256": "b73574c17267e5bd0ffca60b683c66f90fac293fd2f420947a9c3d87cbf8d4b3",
-      "bytes": 6511,
+      "sha256": "da0bd18ab1f8430d5624f7871109bb56cf0db244dfc2f49afa92290c81ebb87a",
+      "bytes": 8980,
       "format": "TSV",
       "version": 2,
-      "rows": 71,
+      "rows": 100,
       "source_path": "src/db/cdir_military_generator_unit_qualities_tables/atbe.tsv",
-      "source_sha256": "c9c3f7a821e0621e5d5aefdbff62e091dec68db0ccc1b9f0060ca713515d40a3"
+      "source_sha256": "484ec411b5849ebc0a938c63b52fcd164a619df3614217ef2e29d588d32d0f8a"
     },
     {
       "internal_path": "db/character_skill_level_details_tables/atbe",
@@ -1257,23 +1245,23 @@
     },
     {
       "internal_path": "db/character_skill_level_to_effects_junctions_tables/atbe_skills",
-      "sha256": "f66104d8ec51e5526cf485523013a9da7f5c5993c79e02b542e121b80b93416a",
-      "bytes": 3002,
+      "sha256": "453e3faea3a7bcfe95b6fcfcfd66e42524d0009703f7d7e3bf8418e4248e5fac",
+      "bytes": 3583,
       "format": "TSV",
       "version": 1,
-      "rows": 23,
+      "rows": 28,
       "source_path": "src/db/character_skill_level_to_effects_junctions_tables/atbe_skills.tsv",
-      "source_sha256": "b7f6bf5a52dd66312454107f99abf676330cb6577d93821198aaf3c4d5dab52a"
+      "source_sha256": "ac4c4805952fbf61441650f06422528217484b6f2c8e4cc068a9af146d6e6eda"
     },
     {
       "internal_path": "db/character_skill_level_to_effects_junctions_tables/atbe_traits",
-      "sha256": "7319daddceb4671d2c235526625333fbe6b8d3e43bab94e27cfbf00cbfbfec7f",
-      "bytes": 3462,
+      "sha256": "cd50c00baab7bef7710741508970b10e805d26cdcc47617d009fbcf8706a16f0",
+      "bytes": 3950,
       "format": "TSV",
       "version": 1,
-      "rows": 30,
+      "rows": 33,
       "source_path": "src/db/character_skill_level_to_effects_junctions_tables/atbe_traits.tsv",
-      "source_sha256": "07076bcc0c75f0d959f0962cd95b3ff04f7dd62695bee9202093843d78474a22"
+      "source_sha256": "eb5da06d46a215ba302bfd5c23ce2c93894577ade37bd5380f919133a0781da5"
     },
     {
       "internal_path": "db/character_skill_node_links_tables/atbe",
@@ -1347,8 +1335,8 @@
     },
     {
       "internal_path": "db/character_skill_nodes_tables/atbe_lords",
-      "sha256": "e92f6ebae3a4dbcced18f1cd25400d41b4133807858de1d5f810260f7668a184",
-      "bytes": 14657,
+      "sha256": "a2e2de1a9d159423308cd55d872d63807b8ab0197adb8706ff67369ac4a06ca1",
+      "bytes": 14633,
       "format": "TSV",
       "version": 6,
       "rows": 129,
@@ -1467,7 +1455,7 @@
     },
     {
       "internal_path": "db/effect_bonus_value_basic_junction_tables/atbe",
-      "sha256": "97dc491d99aa421b67c97f171f9784f11b42c946bdb7ebd5c329cfc85f815bfa",
+      "sha256": "d2fab75e916615012d327c62478f052186663eb950c1e5efa1c8ffe5b150de1a",
       "bytes": 181,
       "format": "TSV",
       "version": 0,
@@ -1477,23 +1465,23 @@
     },
     {
       "internal_path": "db/effect_bonus_value_ids_unit_sets_tables/atbe",
-      "sha256": "ac21c2d4ad41465df04ffb9fe960d156a01e866ea8ea2c1362ec588e1ef47418",
-      "bytes": 5739,
+      "sha256": "56af16a6a825fe8a1777eebb8ad576f228c76e8e63af64de51fb888aa3a85489",
+      "bytes": 6092,
       "format": "TSV",
       "version": 0,
-      "rows": 60,
+      "rows": 63,
       "source_path": "src/db/effect_bonus_value_ids_unit_sets_tables/atbe.tsv",
-      "source_sha256": "00977ae97af24389c87ac2b05a6a5ca6afa6e18c5963af8e70b7c5e799cd37a0"
+      "source_sha256": "1d528b978eeba4a73bd954cf347f7939d4a08b5ed800da08d15a94b3c483076b"
     },
     {
       "internal_path": "db/effect_bonus_value_ids_unit_sets_tables/atbe_caps",
-      "sha256": "105d86a2413380af4bcaafa4818e95c3fdeae5d670bd65ca149410018f9e84c7",
-      "bytes": 1898,
+      "sha256": "8c2e3cf37663c3dda24f8c65e61f8db3c758d826446c3a3b3e6c099385490a5e",
+      "bytes": 1279,
       "format": "TSV",
       "version": 0,
-      "rows": 24,
+      "rows": 16,
       "source_path": "src/db/effect_bonus_value_ids_unit_sets_tables/atbe_caps.tsv",
-      "source_sha256": "1a75625804e7ea50f71cccf9a1fcefa62391d98e82f7a9c88a3e0b236f4aeb81"
+      "source_sha256": "f08039d105d9636ca26aace0cd153560bc0480e33968c01a7515f0819ab6259e"
     },
     {
       "internal_path": "db/effect_bonus_value_ids_unit_sets_tables/atbe_vanilla_skills_sets",
@@ -1577,33 +1565,33 @@
     },
     {
       "internal_path": "db/effect_bonus_value_unit_record_junctions_tables/atbe",
-      "sha256": "32bcf25428f9593543a1fa652ac99622e4bd5d2bc21c1fb4b03e5098ed76119a",
-      "bytes": 3582,
+      "sha256": "bebc1b06ba9f16af6ea9c93a12c38f1828ccfbdac2b279b7dc9f277b3655762e",
+      "bytes": 6045,
       "format": "TSV",
       "version": 0,
-      "rows": 36,
+      "rows": 59,
       "source_path": "src/db/effect_bonus_value_unit_record_junctions_tables/atbe.tsv",
-      "source_sha256": "26a6a55b8fc243b1c43a71023d410157bd4086234c70b705b85007b67ab45264"
+      "source_sha256": "564a62bc1a7840dd033ff6b4ef3c9aab5d4e455e7c3fc2129842c88a0dd88ed1"
     },
     {
       "internal_path": "db/effect_bonus_value_unit_set_unit_ability_junctions_tables/atbe",
-      "sha256": "73a5bcd5e8e1def1a0614a7e4d5706ac36b846ae58c0a9a4a250b8fe7dfa4a85",
-      "bytes": 1854,
+      "sha256": "e45a80ad3c61426744a5b8d5421fadd05f4038e83847ae7d242f4c48d3aca5bb",
+      "bytes": 1925,
       "format": "TSV",
       "version": 0,
-      "rows": 20,
+      "rows": 21,
       "source_path": "src/db/effect_bonus_value_unit_set_unit_ability_junctions_tables/atbe.tsv",
-      "source_sha256": "e1e2d1b76ebab497bab07b22160c5750cedf9c6f48faf9fda55937dab49cef06"
+      "source_sha256": "bdd028f0d8677787f032e4632108dc38e3b3ac9ecbb86d2f31e826ccce61a2ee"
     },
     {
       "internal_path": "db/effect_bonus_value_unit_set_unit_attribute_junctions_tables/atbe",
-      "sha256": "e763bfe5d866bee4b6845054c3317d422ffa09744c39880db53337cd5786c39d",
-      "bytes": 717,
+      "sha256": "4c6822574faaa499add1955c4ead44ae82427d4ee5ad2919fdc89ad820b19358",
+      "bytes": 870,
       "format": "TSV",
       "version": 0,
-      "rows": 8,
+      "rows": 10,
       "source_path": "src/db/effect_bonus_value_unit_set_unit_attribute_junctions_tables/atbe.tsv",
-      "source_sha256": "484e82a8c0406553651eca71c26c6aa4184b57eea3e8b4df8a6dc73e39d7d2f9"
+      "source_sha256": "c079b955a0a4a43f24d8e55f4efc3c547f90b50642b0999dc3449717c5ddaef1"
     },
     {
       "internal_path": "db/effect_bundles_tables/arkhan_lotd",
@@ -1687,7 +1675,7 @@
     },
     {
       "internal_path": "db/effects_tables/arkhan_lotd",
-      "sha256": "0e42c937b395c7d6e3139ec7795649b93f186d6287f2e2ed16445004448a52d7",
+      "sha256": "3e9aaa9ebecb46da127e36cce05d04213022bcf16f888cb7929b1eff8ed16241",
       "bytes": 310,
       "format": "TSV",
       "version": 0,
@@ -1697,7 +1685,7 @@
     },
     {
       "internal_path": "db/effects_tables/atbe_abilities",
-      "sha256": "5e5f076d62db899e7186c95e80a4c8b3dc7aef6622217ca19d73fde4b6df8891",
+      "sha256": "3f11a4e138304e2bca47b066bdc9eae1e19222e4e17b48ab488c63b5252bb8fb",
       "bytes": 1489,
       "format": "TSV",
       "version": 0,
@@ -1707,23 +1695,23 @@
     },
     {
       "internal_path": "db/effects_tables/atbe_caps",
-      "sha256": "7510623e1c0ff716896ffa25306643cdd5790c7b1797e62d5f5fdb344e2b073b",
-      "bytes": 1210,
+      "sha256": "7010bb559184773b444922e1bfbf718fee3316fcfab4038ef491a5a4b9de0903",
+      "bytes": 1118,
       "format": "TSV",
       "version": 0,
-      "rows": 13,
+      "rows": 12,
       "source_path": "src/db/effects_tables/atbe_caps.tsv",
-      "source_sha256": "9337c0bc697f9ca439d68ba35e477ddbc3060f8aebf1238f6f561efc697003f9"
+      "source_sha256": "d2dc363892ec1c4bd3603d11535d6b05228f76fcb64bd8a408d85de4b97c3ca3"
     },
     {
       "internal_path": "db/effects_tables/atbe_effects",
-      "sha256": "5a251156cc8ed7678b7d019ee7e1343be86eeeba32346a1b2ae09adacd4d4f09",
-      "bytes": 8608,
+      "sha256": "0c1ed8ce701cd96af740be9c2bd539c2b9ebe17d955452ce8ace11aaf3d8505a",
+      "bytes": 9013,
       "format": "TSV",
       "version": 0,
-      "rows": 93,
+      "rows": 97,
       "source_path": "src/db/effects_tables/atbe_effects.tsv",
-      "source_sha256": "368fffd1732e8db91e0e01dadd1cc2fdb321094de7575233124f82ad8ab2568d"
+      "source_sha256": "7199aac42ca8229369ab302ec2d735d5d4da396201f3fac0d3aa6e609203aa4c"
     },
     {
       "internal_path": "db/effects_tables/atbe_traits",
@@ -1770,7 +1758,7 @@
       "sha256": "106265b40f10113ce4a8641570bf2f0832c3033cb9e35998b92a104415bb0544",
       "bytes": 1240,
       "format": "native DB",
-      "reason": "(WindowsPath('arkhan-baseline-20261031/raw/db/factions_tables/zzzz_ovnlccp_comp'), 6, KeyError('ColourRGB'))",
+      "reason": "ColourRGB preserved in native format",
       "source_path": "src/db/factions_tables/zzzz_ovnlccp_comp",
       "source_sha256": "106265b40f10113ce4a8641570bf2f0832c3033cb9e35998b92a104415bb0544"
     },
@@ -1786,13 +1774,13 @@
     },
     {
       "internal_path": "db/land_units_tables/atbe",
-      "sha256": "b174923fcd5d9e6766bb545ced659cdb17c8e7e649282dfe68df16f68f73d8e8",
-      "bytes": 54935,
+      "sha256": "fe17cff3b080bd53fc8b19858568fbf1dd0b5766da31e34d41344c6c8aa7ae7d",
+      "bytes": 55502,
       "format": "TSV",
       "version": 54,
-      "rows": 94,
+      "rows": 95,
       "source_path": "src/db/land_units_tables/atbe.tsv",
-      "source_sha256": "3f8ab040072ddd3a0d81057b8ad56f7fd85fa137078ae6ae903ccabf23c9c15f"
+      "source_sha256": "fe14814941c3c8c544162f6d0282f42359e415ac071a431cdb422319db0a1452"
     },
     {
       "internal_path": "db/land_units_to_battle_personalities_junctions_tables/atbe",
@@ -1806,23 +1794,23 @@
     },
     {
       "internal_path": "db/land_units_to_unit_abilites_junctions_tables/atbe",
-      "sha256": "0e3f85582a03c56b713432bf30b35e95e2f8389fa6cb2dd6b958ab99bbf1ff5a",
-      "bytes": 40963,
+      "sha256": "5684ef69bf0e9b93eea436531c99da13a308fa69bda351ce8d47bc36c8b031f5",
+      "bytes": 40580,
       "format": "TSV",
       "version": 1,
-      "rows": 544,
+      "rows": 538,
       "source_path": "src/db/land_units_to_unit_abilites_junctions_tables/atbe.tsv",
-      "source_sha256": "8517e3c7c16b2634286f4de8b6ef21201d4ae53c355074563d4db7f54ab2da4d"
+      "source_sha256": "e51cf2ceaf5de506dc4ea88fee287a71a4661bf063b1581ebf463e37a1b8def3"
     },
     {
       "internal_path": "db/main_units_tables/atbe",
-      "sha256": "6a769e86d0bb806271ffeb0f907a81f88fb90295171bae85f16d5dd43f7f8e48",
-      "bytes": 31473,
+      "sha256": "3b7ef4f7627932cd043467768dab2e52319e7092687676f8959437078f53eb20",
+      "bytes": 31785,
       "format": "TSV",
       "version": 7,
-      "rows": 88,
+      "rows": 89,
       "source_path": "src/db/main_units_tables/atbe.tsv",
-      "source_sha256": "52685ddc37311d0b71b20436a48e9b7e37f012163af53c0ef577909b8b728e95"
+      "source_sha256": "4f3b16d6fd60f6eb674bd04c89965014bc61277191bff0fb70b0685c772da7bf"
     },
     {
       "internal_path": "db/melee_weapons_tables/atbe",
@@ -2176,7 +2164,7 @@
     },
     {
       "internal_path": "db/special_ability_to_auto_deactivate_flags_tables/atbe",
-      "sha256": "7b02efc2ac1aca3cd5c90f7a26185333bfff3e2fabda6b23e48fe1662da7582f",
+      "sha256": "687e71e08283c6177d964a6cd9db16a2a7b3a3c10008a36b4d0deeb195a25a1e",
       "bytes": 954,
       "format": "TSV",
       "version": 0,
@@ -2206,7 +2194,7 @@
     },
     {
       "internal_path": "db/special_ability_to_special_ability_phase_junctions_tables/atbe",
-      "sha256": "9581db17996284bae2a7d4a110779b48fbe1a1ccc02c6d87c287b88a515c528f",
+      "sha256": "82e0b47f432a397d6a6e1c220dbc590ef2b01b070a43ecd6e69f1f75d4451708",
       "bytes": 1477,
       "format": "TSV",
       "version": 2,
@@ -2216,13 +2204,13 @@
     },
     {
       "internal_path": "db/technologies_tables/atbe",
-      "sha256": "560b985e7bac0cb9db85e0ff1979930513f776adf86c5027c86fb48d27b19ed5",
-      "bytes": 3866,
+      "sha256": "d930fb049c70d42297737e89b88493b5b8d5c6e6873f2b06ef0c4fc112902da2",
+      "bytes": 4028,
       "format": "TSV",
       "version": 7,
-      "rows": 33,
+      "rows": 35,
       "source_path": "src/db/technologies_tables/atbe.tsv",
-      "source_sha256": "568492ed2159d3b1143ccfe71dc7e822b1ce7752f79dad6fe97d3cb44e4d0e18"
+      "source_sha256": "afbc0bcc22fea17243c3ea8551686d0d927660a7fc49c0f1eb3c194b84361060"
     },
     {
       "internal_path": "db/technology_character_traits_junctions_tables/atbe",
@@ -2236,33 +2224,33 @@
     },
     {
       "internal_path": "db/technology_effects_junction_tables/atbe",
-      "sha256": "891bf0dd1fba5fdad8713a01823f7618013e3116dc1a0fc99d74112e5ff55cb0",
-      "bytes": 8748,
+      "sha256": "dd106989cacccbaad150f18303b186f3c2a99fcc1fe31014f2ae9fe0fea133fe",
+      "bytes": 9424,
       "format": "TSV",
       "version": 0,
-      "rows": 84,
+      "rows": 91,
       "source_path": "src/db/technology_effects_junction_tables/atbe.tsv",
-      "source_sha256": "a034587d5c35800acfa48da2b98dfc31339223f8970d6b030ac593b2359f897a"
+      "source_sha256": "20c8d12e5b188ebe4f247c69e1434fcb8c079352ab303961c09a270d949c1c86"
     },
     {
       "internal_path": "db/technology_node_links_tables/atbe",
-      "sha256": "293f569e43384c7379f7cb1682be15f70a1bfa08598b6f87352ede592edc3e05",
-      "bytes": 2426,
+      "sha256": "3412148534ea1e784c407ef661ec14b42e825fdbcd337583ec51f1d992eb82ef",
+      "bytes": 2590,
       "format": "TSV",
       "version": 0,
-      "rows": 29,
+      "rows": 31,
       "source_path": "src/db/technology_node_links_tables/atbe.tsv",
-      "source_sha256": "2738ae0925f649d2c2ec4eab6b7b224f0842f203393a91e22fab63ad486c6463"
+      "source_sha256": "a703d7ead2e86cd0d29e53a8cd8262f2bf067ed1a659b6884d5b626e15235873"
     },
     {
       "internal_path": "db/technology_nodes_tables/atbe",
-      "sha256": "ce5f703574072eff31f5f83fc6d03a876a60606a749953d76cdcb608cf39073a",
-      "bytes": 5349,
+      "sha256": "99a5b637fe8e4d2425edcd4bc1cc46bf0695bf3b5cfec3bfd238dc41e1c84563",
+      "bytes": 5641,
       "format": "TSV",
       "version": 0,
-      "rows": 33,
+      "rows": 35,
       "source_path": "src/db/technology_nodes_tables/atbe.tsv",
-      "source_sha256": "1ea00e491217dceb1039943b393b4c4e2add6574d30eacf368c95f8864df41d7"
+      "source_sha256": "373e9ecc8db7ab30124194dc02cf933de44d6baf0311500272eba9eef6693432"
     },
     {
       "internal_path": "db/technology_nodes_tables/atbe_tk",
@@ -2306,13 +2294,13 @@
     },
     {
       "internal_path": "db/technology_ui_tabs_to_technology_nodes_junctions_tables/atbe",
-      "sha256": "23406a6da28b3318b9834c4794436622d1e7cde30c15ac11e71d85695391ae15",
-      "bytes": 5036,
+      "sha256": "19afc5601439856d253bb9bf02c0a5a229441a2d23c08547c3966f312ffdff64",
+      "bytes": 5126,
       "format": "TSV",
       "version": 0,
-      "rows": 107,
+      "rows": 109,
       "source_path": "src/db/technology_ui_tabs_to_technology_nodes_junctions_tables/atbe.tsv",
-      "source_sha256": "215dd814349d8a5c1023ed96773916fbae90a48bf85c69c4423e4867bb3b91f4"
+      "source_sha256": "e5994ec6f6bbdc076aee141e4a143071b06b8dc2109026977b6927806fe51201"
     },
     {
       "internal_path": "db/trait_info_tables/atbe",
@@ -2326,33 +2314,33 @@
     },
     {
       "internal_path": "db/trait_level_effects_tables/atbe",
-      "sha256": "49e8c346e42d2a51fe2f59bae73fb3905fe03a10fd26b5bde52f552da1494694",
-      "bytes": 1823,
+      "sha256": "1d24908403a47566d818c2947e4d55ebc3450c5954c760f384f2712d7f654c91",
+      "bytes": 2294,
       "format": "TSV",
       "version": 0,
-      "rows": 16,
+      "rows": 19,
       "source_path": "src/db/trait_level_effects_tables/atbe.tsv",
-      "source_sha256": "d465ce5a22fc32438d50f603b3f00adb8d59146cc8a0ccf8491b71ecf55bb68a"
+      "source_sha256": "43965cbd087fe8372ea978795e42ba0205d61740d14bcfe08d2f267e51476265"
     },
     {
       "internal_path": "db/twad_key_deletes_tables/atbe",
-      "sha256": "de2a39175c8e471d15e52fabb880d3131082de844603a74b3a6683fd964db51f",
-      "bytes": 6032,
+      "sha256": "7eba045beba7166d17c24f5bc4ac266fb340d3a3347dc93376d34f1cf43fd015",
+      "bytes": 7222,
       "format": "TSV",
       "version": 0,
-      "rows": 52,
+      "rows": 63,
       "source_path": "src/db/twad_key_deletes_tables/atbe.tsv",
-      "source_sha256": "f671042007b1530ae28dc153b8b73affff4bfc142f3947d5f2e3df45002c11e9"
+      "source_sha256": "db580475127c84812199246985db595d36669c6d9ad2891579e239afcca980c2"
     },
     {
       "internal_path": "db/ui_effect_excluded_units_and_sets_tables/atbe",
-      "sha256": "591f7cc77446b76074e301519c01270fcad3c970fb0aa61d7afadf7af3dcfe73",
-      "bytes": 607,
+      "sha256": "98d2522e451736623c732a95e9708a42059569920b6891833934bd0865b15602",
+      "bytes": 3382,
       "format": "TSV",
       "version": 0,
-      "rows": 8,
+      "rows": 45,
       "source_path": "src/db/ui_effect_excluded_units_and_sets_tables/atbe.tsv",
-      "source_sha256": "5bb3569231cddfc22784988bf4ab9b47aa9fc3e5270b954e086ded323f1c6747"
+      "source_sha256": "17cffdc6af6e47a474454537f20590e1ec0b729d1c5d753f38621680bca61f0c"
     },
     {
       "internal_path": "db/ui_features_to_factions_tables/atbe",
@@ -2376,23 +2364,23 @@
     },
     {
       "internal_path": "db/ui_unit_bullet_point_unit_overrides_tables/atbe",
-      "sha256": "8bf0d1eedd499fb7e12b11ffa5f511c0cf50068d5cea7a7e7bcc5e6406ae5485",
-      "bytes": 10103,
+      "sha256": "9d41329aa11e354194fc7001695851acfbe0479864ee1700a23ee6cf163e4e08",
+      "bytes": 10254,
       "format": "TSV",
       "version": 0,
-      "rows": 203,
+      "rows": 207,
       "source_path": "src/db/ui_unit_bullet_point_unit_overrides_tables/atbe.tsv",
-      "source_sha256": "70fe30431fb8eec6f47e8daa75f6dab2c200e0999af0dbfc99835bfc03772e3f"
+      "source_sha256": "920c23591eeb6d47816360d9f9bbac7dfeedc215c02732467667dc8e30a30cb3"
     },
     {
       "internal_path": "db/unit_abilities_tables/atbe",
-      "sha256": "3ba67c2cb9e8627dc64d73e5c537b6a51d47c859f1836cbd6bc4a14126d663e9",
-      "bytes": 3768,
+      "sha256": "f85d3272953c0de1f5a1bbaca8655f3e62936e98f4e2a39256e92c4e6b2c2229",
+      "bytes": 3745,
       "format": "TSV",
       "version": 17,
       "rows": 23,
       "source_path": "src/db/unit_abilities_tables/atbe.tsv",
-      "source_sha256": "540c11658ec7897cd3c5f4cef7e494508288ae526fc34b72c15e3a77ecc6628d"
+      "source_sha256": "3b09f8e4826649d391324919c047b0623020c575324c7b955649420277f837fa"
     },
     {
       "internal_path": "db/unit_abilities_to_additional_ui_effects_juncs_tables/atbe",
@@ -2466,47 +2454,47 @@
     },
     {
       "internal_path": "db/unit_set_to_unit_junctions_tables/atbe",
-      "sha256": "c5fa61c540c1b2dde54c3a73b87a9809cc15d806dc76ce17cf549b44c5fd837a",
-      "bytes": 34871,
+      "sha256": "d7b380b9afcf75eb7997f8fbbdfa3a9e8930690f7cfce1a29f027d85660e9008",
+      "bytes": 37943,
       "format": "TSV",
       "version": 1,
-      "rows": 507,
+      "rows": 552,
       "source_path": "src/db/unit_set_to_unit_junctions_tables/atbe.tsv",
-      "source_sha256": "ab913e7d95840b3374798619c3b75c3e72855d81b6a67f8684cb88acf2d483ee"
+      "source_sha256": "24467aec613cbf0152332a63aebe6dec179ea92aefc2e38a6939c50cf87a59ef"
     },
     {
       "internal_path": "db/unit_set_unit_ability_junctions_tables/atbe",
-      "sha256": "e9972b60cee0d9c32dfcbb9a3ab2b9cf9bc4ff7c9ac27f66317b7fd97836319b",
-      "bytes": 1924,
+      "sha256": "5ed143a45b2788319db55e4355e8a2cf80cf2cd33db1d4bc529819bb25475780",
+      "bytes": 2014,
       "format": "TSV",
       "version": 0,
-      "rows": 20,
+      "rows": 21,
       "source_path": "src/db/unit_set_unit_ability_junctions_tables/atbe.tsv",
-      "source_sha256": "be439b66abaf5c9a356973bbb6bdb8a259a8e84ddc2cf0f653caa9485b31316e"
+      "source_sha256": "96cd5dd5bfdd9aa14319aeeccc43d1c9c0cf7583dd6acb06322e3acf53807d0e"
     },
     {
       "internal_path": "db/unit_set_unit_attribute_junctions_tables/atbe",
-      "sha256": "13955411dc5e82e8d0724606fa8055c7d085c33c9790bf34b171fec3fe1d112f",
-      "bytes": 779,
+      "sha256": "3387b2b944b2505df9d9ecf405281c0661232b75a1f59a2696d6d0f5f66e263d",
+      "bytes": 924,
       "format": "TSV",
       "version": 0,
-      "rows": 10,
+      "rows": 12,
       "source_path": "src/db/unit_set_unit_attribute_junctions_tables/atbe.tsv",
-      "source_sha256": "c4ad8beb9ee57acc66383d0f66a467c4d71e6aa531df4c8e85e94924d05f48a7"
+      "source_sha256": "698696737dbca3212f1c47c43731f56568391476d45166544e97953ef90488a6"
     },
     {
       "internal_path": "db/unit_sets_tables/atbe",
-      "sha256": "be735df3a37bd569dd8f3288cc9f32acca156c54509b14e99196e35a1141b942",
-      "bytes": 2846,
+      "sha256": "7082a277a42094a2dbc05bf8446d72abc9d6a805d15a76bd4eb8e4e42aab068d",
+      "bytes": 2991,
       "format": "TSV",
       "version": 2,
-      "rows": 67,
+      "rows": 71,
       "source_path": "src/db/unit_sets_tables/atbe.tsv",
-      "source_sha256": "b78a89d8b683c1c2712fd3366857780323c76bcc39de30311ccd264da7fb48c0"
+      "source_sha256": "22d972a8fe54495bcc804f2195fcb8893078392edcad155b805f4a951a464d40"
     },
     {
       "internal_path": "db/unit_special_abilities_tables/atbe",
-      "sha256": "10bea9df4b4d5d40f549de988b72a36bd680392375b0e614c0ad7914b080c3bf",
+      "sha256": "c30d0c0ee9c494c7ce6b617bf42161e4196fa8fda0fc0e215e92246583694812",
       "bytes": 7408,
       "format": "TSV",
       "version": 74,
@@ -2526,13 +2514,13 @@
     },
     {
       "internal_path": "db/unit_variants_tables/atbe",
-      "sha256": "403def870c814e832c2fd0f725386155a709389824484a5f1c38a5545aac5f2f",
-      "bytes": 21387,
+      "sha256": "c89dcb5b90fbaee82fdd6d589090dc86cf8b170cae63c25c297f94ce49353fdc",
+      "bytes": 21496,
       "format": "TSV",
       "version": 5,
-      "rows": 141,
+      "rows": 142,
       "source_path": "src/db/unit_variants_tables/atbe.tsv",
-      "source_sha256": "f7108fcbc5a32e50d070cc24c3a8f5922fd29bc3c4811e23a868be961ac93e10"
+      "source_sha256": "d025feb051844301e30e904d372487237674044a801b13c9523d3f70984d3e2e"
     },
     {
       "internal_path": "db/units_custom_battle_mounts_tables/atbe",
@@ -2546,32 +2534,32 @@
     },
     {
       "internal_path": "db/units_custom_battle_permissions_tables/atbe",
-      "sha256": "40fcbcb21c8b13f3a86214cb0b018a2eb4d5967ea2169706ec7ea0532ea964ce",
-      "bytes": 10430,
+      "sha256": "a1eec14b763deb12094f1a975aa4461fa988b94758f700ebaf237d1f25b3a58c",
+      "bytes": 11441,
       "format": "TSV",
       "version": 11,
-      "rows": 57,
+      "rows": 62,
       "source_path": "src/db/units_custom_battle_permissions_tables/atbe.tsv",
-      "source_sha256": "0e276f6afb15a5eac6ea786192ab1df275470037ece10abe06f49a3b85792045"
+      "source_sha256": "313721ac4c3ef496665fad03d4f5d8c75b62113d917b3cc5065dcc163230aee0"
     },
     {
       "internal_path": "db/units_custom_battle_types_tables/atbe",
-      "sha256": "dd558beb49fc92f9fc1ab9b5f72f271b7ba747f22356bd850b4f3a6f3865e2c3",
+      "sha256": "a64bf5272fd80cfbaf60ed084e0b0f1d6e7210eadc29d7482e5d8ae5428885f4",
       "bytes": 826,
       "format": "native DB",
-      "reason": "(WindowsPath('arkhan-baseline-20261031/raw/db/units_custom_battle_types_tables/atbe'), 3, KeyError('ColourRGB'))",
+      "reason": "ColourRGB preserved in native format",
       "source_path": "src/db/units_custom_battle_types_tables/atbe",
-      "source_sha256": "dd558beb49fc92f9fc1ab9b5f72f271b7ba747f22356bd850b4f3a6f3865e2c3"
+      "source_sha256": "a64bf5272fd80cfbaf60ed084e0b0f1d6e7210eadc29d7482e5d8ae5428885f4"
     },
     {
       "internal_path": "db/units_to_groupings_military_permissions_tables/atbe",
-      "sha256": "90ebe19d0763638b5872103db2acafb2aaf9cbfe311aa8ab05cdb4bec9e1336a",
-      "bytes": 5563,
+      "sha256": "2fe2395cbde8f8b0ee5b3385c847bee38b96ff764da30208711cdf33acb6b2bf",
+      "bytes": 5560,
       "format": "TSV",
       "version": 0,
       "rows": 83,
       "source_path": "src/db/units_to_groupings_military_permissions_tables/atbe.tsv",
-      "source_sha256": "445a6d2ceb88c4bf1a81f8801eb69db8bf3ccd7b4616372c265c8c8073622a02"
+      "source_sha256": "f1cfc213a36de490590432959a226805849ef33fe844e94491eb90a6b9ac976b"
     },
     {
       "internal_path": "db/variants_tables/atbe",
@@ -2585,12 +2573,11 @@
     },
     {
       "internal_path": "script/campaign/mod/arkhan_land_of_the_dead.lua",
-      "sha256": "a7e8133705652bfa73f3f2165150089f65487216d9dafab49c866dadafea4db7",
-      "bytes": 19239,
+      "sha256": "6082010a9b14c296c890ebe01e9cdc7775a6e687d06f46cad7fdaac10d52efad",
+      "bytes": 18586,
       "format": "raw",
       "source_path": "src/script/campaign/mod/arkhan_land_of_the_dead.lua",
-      "source_sha256": "a7e8133705652bfa73f3f2165150089f65487216d9dafab49c866dadafea4db7",
-      "input_payload_sha256": "6082010a9b14c296c890ebe01e9cdc7775a6e687d06f46cad7fdaac10d52efad"
+      "source_sha256": "6082010a9b14c296c890ebe01e9cdc7775a6e687d06f46cad7fdaac10d52efad"
     },
     {
       "internal_path": "script/campaign/mod/arkhan_new_army.lua",
@@ -2736,13 +2723,13 @@
     },
     {
       "internal_path": "text/db/atbe_agent_recruitment_categories__.loc",
-      "sha256": "de7bb041e8343571ce07b5750e720186b87568b38f448c6302c9328eba8c7cbb",
+      "sha256": "efcb04f18bf7ef52741f81d3ed76e209a6327946178b7ca26ecd21a7c7683c34",
       "bytes": 1766,
       "format": "native LOC",
       "version": 1,
       "rows": 8,
       "source_path": "src/text/db/atbe_agent_recruitment_categories__.loc",
-      "source_sha256": "de7bb041e8343571ce07b5750e720186b87568b38f448c6302c9328eba8c7cbb"
+      "source_sha256": "efcb04f18bf7ef52741f81d3ed76e209a6327946178b7ca26ecd21a7c7683c34"
     },
     {
       "internal_path": "text/db/atbe_agent_subtypes__.loc",
@@ -2856,13 +2843,13 @@
     },
     {
       "internal_path": "text/db/atbe_effects__.loc",
-      "sha256": "d23463ca22aa4babe4e5aa6e75e18b0dd5e16aeb08ab46f5d01199f1df3c5339",
-      "bytes": 30061,
+      "sha256": "4642d4c03d099ea9bcef99dad2f7922ac344f4126601c7be2d780bea9ea82e4d",
+      "bytes": 30977,
       "format": "native LOC",
       "version": 1,
-      "rows": 127,
+      "rows": 131,
       "source_path": "src/text/db/atbe_effects__.loc",
-      "source_sha256": "d23463ca22aa4babe4e5aa6e75e18b0dd5e16aeb08ab46f5d01199f1df3c5339"
+      "source_sha256": "4642d4c03d099ea9bcef99dad2f7922ac344f4126601c7be2d780bea9ea82e4d"
     },
     {
       "internal_path": "text/db/atbe_effects_additional_tooltip_details__.loc",
@@ -2886,13 +2873,13 @@
     },
     {
       "internal_path": "text/db/atbe_land_units__.loc",
-      "sha256": "f77c38998240d79b250f5d75c06a789b3b627873c01334476069b03977e6342e",
-      "bytes": 27041,
+      "sha256": "a9f440bc2f9b38744ed046f7747565e34465dba9aa05a8b3be54382c402571fd",
+      "bytes": 25547,
       "format": "native LOC",
       "version": 1,
-      "rows": 189,
+      "rows": 177,
       "source_path": "src/text/db/atbe_land_units__.loc",
-      "source_sha256": "f77c38998240d79b250f5d75c06a789b3b627873c01334476069b03977e6342e"
+      "source_sha256": "a9f440bc2f9b38744ed046f7747565e34465dba9aa05a8b3be54382c402571fd"
     },
     {
       "internal_path": "text/db/atbe_names__.loc",
@@ -2936,13 +2923,13 @@
     },
     {
       "internal_path": "text/db/atbe_technologies__.loc",
-      "sha256": "82be323fe3bb6f236c9a6d46007f19bf67aea5dd4af8899b924bc4b338d242e1",
-      "bytes": 19141,
+      "sha256": "f185a3b89192a17027240e7cad0e11f973be046d6eeb4a7aa46d3afc47a3c5c2",
+      "bytes": 19619,
       "format": "native LOC",
       "version": 1,
       "rows": 99,
       "source_path": "src/text/db/atbe_technologies__.loc",
-      "source_sha256": "82be323fe3bb6f236c9a6d46007f19bf67aea5dd4af8899b924bc4b338d242e1"
+      "source_sha256": "f185a3b89192a17027240e7cad0e11f973be046d6eeb4a7aa46d3afc47a3c5c2"
     },
     {
       "internal_path": "text/db/atbe_technology_ui_tabs__.loc",
@@ -3020,12 +3007,11 @@
     },
     {
       "internal_path": "ui/buildings/icons/stephen_tmb_estate_1.png",
-      "sha256": "badc50c4d969dfbfa3662dd554fb76d543dec0ee0fb2cd180549e10adbabe8c8",
-      "bytes": 3453,
+      "sha256": "3ea30e07770a6eff8302fca299ec862206ac6b4d9b8f0d7c54e68e667486fe04",
+      "bytes": 7405,
       "format": "raw",
       "source_path": "src/ui/buildings/icons/stephen_tmb_estate_1.png",
-      "source_sha256": "badc50c4d969dfbfa3662dd554fb76d543dec0ee0fb2cd180549e10adbabe8c8",
-      "input_payload_sha256": "3ea30e07770a6eff8302fca299ec862206ac6b4d9b8f0d7c54e68e667486fe04"
+      "source_sha256": "3ea30e07770a6eff8302fca299ec862206ac6b4d9b8f0d7c54e68e667486fe04"
     },
     {
       "internal_path": "ui/campaign ui/arkhan_lotd_necromantic_energy_topbar.twui.xml",
@@ -3218,6 +3204,14 @@
       "format": "raw",
       "source_path": "src/ui/campaign ui/technologies/arkhan_tech_undying_host.png",
       "source_sha256": "1f61ceed56f0c87845c5630fce3ef50b579a23e9893a46a3d386f90de35480d5"
+    },
+    {
+      "internal_path": "ui/campaign ui/technologies/arkhan_tech_undying_masses.png",
+      "sha256": "dddff4d01ea03fffa81338950a2a5b0b9a626b99f75ee5b4a5a7917c8d0d298e",
+      "bytes": 10307,
+      "format": "raw",
+      "source_path": "src/ui/campaign ui/technologies/arkhan_tech_undying_masses.png",
+      "source_sha256": "dddff4d01ea03fffa81338950a2a5b0b9a626b99f75ee5b4a5a7917c8d0d298e"
     },
     {
       "internal_path": "ui/campaign ui/technologies/arkhan_wh3_dlc26_tech_tmb_times_gone_by.png",
@@ -3514,6 +3508,14 @@
       "format": "raw",
       "source_path": "src/ui/campaign ui/technologies/arkhan_wh_main_vmp_strigoi_legacy.png",
       "source_sha256": "b09117aa08af2617e87326156610fb4790182c6743eba285397af0ecd36cd6ee"
+    },
+    {
+      "internal_path": "ui/campaign ui/technologies/necro_tech_crypt_no_spikes.png",
+      "sha256": "e05a75c00d1237aa4bca81aa8cd432b0ac86fd1b35cf72386685e58d34ce29cd",
+      "bytes": 10727,
+      "format": "raw",
+      "source_path": "src/ui/campaign ui/technologies/necro_tech_crypt_no_spikes.png",
+      "source_sha256": "e05a75c00d1237aa4bca81aa8cd432b0ac86fd1b35cf72386685e58d34ce29cd"
     },
     {
       "internal_path": "ui/campaign ui/technologies/wh2_dlc09_item_abilities_staff_of_nagash.png",
@@ -4764,6 +4766,14 @@
       "source_sha256": "47d1f48de7391fb36f3955de404ea4337783508a1cb22f2c65f799c079b415e8"
     },
     {
+      "internal_path": "ui/units/icons/xereus_tmb_mon_mournguls.png",
+      "sha256": "e46b48ce1e67814b19d23d50efa39cde5737c5a62e47ee7c4c4a979c42f77956",
+      "bytes": 19445,
+      "format": "raw",
+      "source_path": "src/ui/units/icons/xereus_tmb_mon_mournguls.png",
+      "source_sha256": "e46b48ce1e67814b19d23d50efa39cde5737c5a62e47ee7c4c4a979c42f77956"
+    },
+    {
       "internal_path": "ui/units/icons/xereus_tmb_mon_necrosphinx.png",
       "sha256": "100917cb947a88f419dc06a6b1a469de268eeb4d3d3d809e605e1f2acfd7401b",
       "bytes": 19536,
@@ -4874,22 +4884,6 @@
       "format": "raw",
       "source_path": "src/ui/units/icons/xereus_tmb_tomb_guard_ror.png",
       "source_sha256": "27f324bd5553d24e973cc5d8a35486a8f195c38d40e4d97e811734acb1994c90"
-    },
-    {
-      "internal_path": "ui/units/icons/xereus_tmb_veh_black_coach.png",
-      "sha256": "8f2fa8ffb125fcf80adc0071af90b1bbf396aed4703b31392dafbad0a5cde320",
-      "bytes": 18001,
-      "format": "raw",
-      "source_path": "src/ui/units/icons/xereus_tmb_veh_black_coach.png",
-      "source_sha256": "8f2fa8ffb125fcf80adc0071af90b1bbf396aed4703b31392dafbad0a5cde320"
-    },
-    {
-      "internal_path": "ui/units/icons/xereus_tmb_veh_coven_throne.png",
-      "sha256": "f66bcb7d95feb4eab659a7172fe7a7ec3fdfd3e7d98605908e9044ba3dededca",
-      "bytes": 21948,
-      "format": "raw",
-      "source_path": "src/ui/units/icons/xereus_tmb_veh_coven_throne.png",
-      "source_sha256": "f66bcb7d95feb4eab659a7172fe7a7ec3fdfd3e7d98605908e9044ba3dededca"
     },
     {
       "internal_path": "ui/units/icons/xereus_tmb_veh_mortis_engine.png",
@@ -5236,6 +5230,14 @@
       "source_sha256": "1a8b246d660f92f97553ea9230b8c3c3663cd2f154fed2acc63418fd5fb5a987"
     },
     {
+      "internal_path": "ui/units/infopics/xereus_tmb_mon_mournguls.png",
+      "sha256": "644020a9d87b8b7daf5ab3492085220fb5c585e75f70251f74d026b14fd074f3",
+      "bytes": 99960,
+      "format": "raw",
+      "source_path": "src/ui/units/infopics/xereus_tmb_mon_mournguls.png",
+      "source_sha256": "644020a9d87b8b7daf5ab3492085220fb5c585e75f70251f74d026b14fd074f3"
+    },
+    {
       "internal_path": "ui/units/infopics/xereus_tmb_mon_necrosphinx.png",
       "sha256": "ed007f5822b6d54f9f827ab7014e604dfe1f89347b54aa93950751d0c557f3ae",
       "bytes": 78963,
@@ -5322,30 +5324,6 @@
       "format": "raw",
       "source_path": "src/ui/units/infopics/xereus_tmb_tomb_guard_ror.png",
       "source_sha256": "06a7b4a5643e330389cb34f29700c6e9bcf974a7f53d6dba01907e7c3a539dd5"
-    },
-    {
-      "internal_path": "ui/units/infopics/xereus_tmb_veh_black_coach.png",
-      "sha256": "cb82e156257b5121f3ed154f960542f106422754726d678f0086ff2ba7f0387e",
-      "bytes": 71080,
-      "format": "raw",
-      "source_path": "src/ui/units/infopics/xereus_tmb_veh_black_coach.png",
-      "source_sha256": "cb82e156257b5121f3ed154f960542f106422754726d678f0086ff2ba7f0387e"
-    },
-    {
-      "internal_path": "ui/units/infopics/xereus_tmb_veh_coven_throne.png",
-      "sha256": "fadf57eef1a26bd14edba93ef2cfa2d5fb230e3d8d343a4cbb10ce33a21669fa",
-      "bytes": 87396,
-      "format": "raw",
-      "source_path": "src/ui/units/infopics/xereus_tmb_veh_coven_throne.png",
-      "source_sha256": "fadf57eef1a26bd14edba93ef2cfa2d5fb230e3d8d343a4cbb10ce33a21669fa"
-    },
-    {
-      "internal_path": "ui/units/infopics/xereus_tmb_veh_mortis_engine.png",
-      "sha256": "14c70fd4e6dcb49a48f741e99752d6f0b31223de7e352eb51508ba53560fad95",
-      "bytes": 82081,
-      "format": "raw",
-      "source_path": "src/ui/units/infopics/xereus_tmb_veh_mortis_engine.png",
-      "source_sha256": "14c70fd4e6dcb49a48f741e99752d6f0b31223de7e352eb51508ba53560fad95"
     },
     {
       "internal_path": "variantmeshes/variantmeshdefinitions/lsh_nehekwight_base.variantmeshdefinition",
@@ -6282,66 +6260,12 @@
       "format": "raw",
       "source_path": "src/vfx/wh_main_shadow_armour.xml",
       "source_sha256": "d02965c6e4b4a794c4b2dc7b47562722563d3996978c39005d507b4339fa2c9e"
-    },
-    {
-      "internal_path": "ui/units/icons/wh2_dlc11_cst_mournguls.png",
-      "sha256": "e17fec5d34497590eeae4f3360099a7765b572df2e9376644a7025360a37fc90",
-      "bytes": 21184,
-      "format": "raw",
-      "source_path": "src/ui/units/icons/wh2_dlc11_cst_mournguls.png",
-      "source_sha256": "e17fec5d34497590eeae4f3360099a7765b572df2e9376644a7025360a37fc90"
-    },
-    {
-      "internal_path": "ui/units/infopics/wh2_dlc11_cst_mournguls.png",
-      "sha256": "7774a0a0dc7a4a850e8264e26f97eb5f93c5331ec5b53e12ca7dd7a8d294aea3",
-      "bytes": 94738,
-      "format": "raw",
-      "source_path": "src/ui/units/infopics/wh2_dlc11_cst_mournguls.png",
-      "source_sha256": "7774a0a0dc7a4a850e8264e26f97eb5f93c5331ec5b53e12ca7dd7a8d294aea3"
-    },
-    {
-      "internal_path": "ui/campaign ui/technologies/arkhan_tech_unquiet_spirits.png",
-      "sha256": "5fa60c96699885ffa9c95dbe92e963aa861e9f672c44587189e6f0e8b0684ffa",
-      "bytes": 10441,
-      "format": "raw",
-      "source_path": "src/ui/campaign ui/technologies/arkhan_tech_unquiet_spirits.png",
-      "source_sha256": "5fa60c96699885ffa9c95dbe92e963aa861e9f672c44587189e6f0e8b0684ffa"
-    },
-    {
-      "internal_path": "ui/campaign ui/technologies/arkhan_tech_endless_ranks_i.png",
-      "sha256": "774d08c8bc52bf684c5b20f13759930843535c2682a04ed3a2a038ffa0b2fcb7",
-      "bytes": 11289,
-      "format": "raw",
-      "source_path": "src/ui/campaign ui/technologies/arkhan_tech_endless_ranks_i.png",
-      "source_sha256": "774d08c8bc52bf684c5b20f13759930843535c2682a04ed3a2a038ffa0b2fcb7"
-    },
-    {
-      "internal_path": "ui/campaign ui/technologies/arkhan_tech_endless_ranks_ii.png",
-      "sha256": "77de995b3aaaddd3e8f6e8f353edab65021326ae549f117c0fcb3f8378b400b5",
-      "bytes": 11234,
-      "format": "raw",
-      "source_path": "src/ui/campaign ui/technologies/arkhan_tech_endless_ranks_ii.png",
-      "source_sha256": "77de995b3aaaddd3e8f6e8f353edab65021326ae549f117c0fcb3f8378b400b5"
-    },
-    {
-      "internal_path": "ui/campaign ui/technologies/arkhan_tech_endless_ranks_iii.png",
-      "sha256": "bbe82bc426bfd3f3f46bd90630298754a9334fb387aef02e40585817f5c6361c",
-      "bytes": 11171,
-      "format": "raw",
-      "source_path": "src/ui/campaign ui/technologies/arkhan_tech_endless_ranks_iii.png",
-      "source_sha256": "bbe82bc426bfd3f3f46bd90630298754a9334fb387aef02e40585817f5c6361c"
-    },
-    {
-      "internal_path": "ui/campaign ui/technologies/arkhan_tech_undying_masses.png",
-      "sha256": "dddff4d01ea03fffa81338950a2a5b0b9a626b99f75ee5b4a5a7917c8d0d298e",
-      "bytes": 10307,
-      "format": "raw",
-      "source_path": "src/ui/campaign ui/technologies/arkhan_tech_undying_masses.png",
-      "source_sha256": "dddff4d01ea03fffa81338950a2a5b0b9a626b99f75ee5b4a5a7917c8d0d298e"
     }
   ],
   "removed_unit_keys": [
     "xereus_tmb_veh_black_coach",
     "xereus_tmb_veh_coven_throne"
-  ]
+  ],
+  "workshop_manifest": "6537772716110176026",
+  "version": "4.0.7"
 }

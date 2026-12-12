@@ -1,6 +1,14 @@
 building	effect	effect_scope	value	value_damaged	value_ruined	context_requirement
 #building_effects_junction_tables;0;db/building_effects_junction_tables/atb_effects						
-wh2_dlc09_tmb_arkhan_burial_mound_4	wh2_dlc09_effect_unit_cap_tmb_inf_crypt_ghouls	building_to_faction_own	6.0	0.0	0.0	
+wh2_dlc09_tmb_infantry_2	stephen_cap_grave_guard_combo	building_to_faction_own	1.0	2.0	0.0	IsFactionArkhan
+wh2_dlc09_tmb_infantry_3	stephen_cap_grave_guard_combo	building_to_faction_own	2.0	2.0	0.0	IsFactionArkhan
+wh2_dlc09_tmb_arkhan_burial_mound	stephen_cap_bats_ghouls_hosts_wolves_wraiths	building_to_faction_own	2.0	2.0	0.0	
+wh2_dlc09_tmb_arkhan_burial_mound_2	stephen_cap_bats_ghouls_hosts_wolves_wraiths	building_to_faction_own	4.0	4.0	0.0	
+wh2_dlc09_tmb_arkhan_burial_mound_2	stephen_cap_mournguls	building_to_faction_own	2.0	2.0	0.0	
+wh2_dlc09_tmb_arkhan_burial_mound_3	stephen_cap_bats_ghouls_hosts_wolves_wraiths	building_to_faction_own	6.0	6.0	0.0	
+wh2_dlc09_tmb_arkhan_burial_mound_3	stephen_cap_mournguls	building_to_faction_own	2.0	2.0	0.0	
+wh2_dlc09_tmb_arkhan_burial_mound_4	stephen_cap_bats_ghouls_hosts_wolves_wraiths	building_to_faction_own	6.0	6.0	0.0	
+wh2_dlc09_tmb_arkhan_burial_mound_4	stephen_cap_mournguls	building_to_faction_own	4.0	4.0	0.0	
 stephen_tmb_spirits_1	wh2_dlc09_effect_unit_cap_tmb_inf_spirit_host	building_to_faction_own	2.0	2.0	0.0	
 stephen_tmb_spirits_2	wh2_dlc09_effect_unit_cap_tmb_inf_spirit_host	building_to_faction_own	4.0	4.0	0.0	
 stephen_tmb_spirits_2	wh2_dlc09_effect_unit_cap_tmb_inf_cairn_wraiths	building_to_faction_own	2.0	2.0	0.0	
@@ -36,17 +44,17 @@ stephen_tmb_defence_minor_2	wh3_main_effect_building_settlement_supply_points	re
 stephen_tmb_defence_minor_2	wh3_main_effect_unfortified_settlement_battle	region_to_region_own	1.0	1.0	1.0	
 stephen_tmb_defence_minor_2	wh_main_effect_force_stat_leadership_enemy_unit	province_to_force_enemy_provincewide	-4.0	-2.0	0.0	ArkhanLandOfTheDeadDevastated
 stephen_tmb_defence_minor_2	wh3_main_effect_building_settlement_initial_supply_points	region_to_region_own	500.0	250.0	0.0	Has1Proclamation
-stephen_tmb_growth_1	arkhan_lotd_effect_necromantic_energy_buildings	region_to_region_own	1.0	0.5	0.0	ArkhanLandOfTheDeadDevastated
+stephen_tmb_growth_1	wh_main_effect_public_order_base	region_to_region_own	1.0	0.5	0.0	ArkhanLandOfTheDeadDevastated
 stephen_tmb_growth_1	wh3_main_effect_corruption_vampiric_adjacent_provinces	region_to_province_own_unseen	2.0	1.0	0.0	
 stephen_tmb_growth_1	wh3_main_effect_corruption_vampiric_buildings	region_to_region_own	2.0	1.0	0.0	
 stephen_tmb_growth_1	wh_main_effect_province_growth_building	region_to_province_own_unseen	25.0	12.0	0.0	
 stephen_tmb_growth_1	wh_main_effect_public_order_base	province_to_province_own_unseen	2.0	1.0	0.0	
-stephen_tmb_growth_2	arkhan_lotd_effect_necromantic_energy_buildings	region_to_region_own	2.0	1.0	0.0	ArkhanLandOfTheDeadDevastated
+stephen_tmb_growth_2	wh_main_effect_public_order_base	region_to_region_own	2.0	1.0	0.0	ArkhanLandOfTheDeadDevastated
 stephen_tmb_growth_2	wh3_main_effect_corruption_vampiric_adjacent_provinces	region_to_province_own_unseen	3.0	2.0	0.0	
 stephen_tmb_growth_2	wh3_main_effect_corruption_vampiric_buildings	region_to_region_own	3.0	2.0	0.0	
 stephen_tmb_growth_2	wh_main_effect_province_growth_building	region_to_province_own_unseen	35.0	17.0	0.0	
 stephen_tmb_growth_2	wh_main_effect_public_order_base	province_to_province_own_unseen	3.0	2.0	0.0	
-stephen_tmb_growth_3	arkhan_lotd_effect_necromantic_energy_buildings	region_to_region_own	3.0	1.0	0.0	ArkhanLandOfTheDeadDevastated
+stephen_tmb_growth_3	wh_main_effect_public_order_base	region_to_region_own	3.0	1.0	0.0	ArkhanLandOfTheDeadDevastated
 stephen_tmb_growth_3	wh3_main_effect_corruption_vampiric_adjacent_provinces	region_to_province_own_unseen	4.0	2.0	0.0	
 stephen_tmb_growth_3	wh3_main_effect_corruption_vampiric_buildings	region_to_region_own	4.0	2.0	0.0	
 stephen_tmb_growth_3	wh_main_effect_province_growth_building	region_to_province_own_unseen	45.0	22.0	0.0	
@@ -67,6 +75,7 @@ stephen_tmb_estate_2	wh_dlc07_effect_campaign_attrition_vampiric_attrition_casua
 stephen_tmb_estate_2	wh2_main_effect_force_enemy_campaign_movement_range	region_to_force_enemy	-10.0	-5.0	0.0	
 stephen_tmb_estate_3	wh_dlc07_effect_campaign_attrition_vampiric_attrition_casualties_good	province_to_force_enemy_provincewide	30.0	15.0	0.0	
 stephen_tmb_estate_3	wh2_main_effect_force_enemy_campaign_movement_range	region_to_force_enemy	-15.0	-8.0	0.0	
+stephen_tmb_estate_3	wh3_dlc24_effect_force_stat_armour_enemy	region_to_force_enemy	-10.0	-5.0	0.0	ArkhanLandOfTheDeadDevastated
 stephen_tmb_necropolis_1	wh3_main_effect_spell_mastery	building_to_character_own_factionwide	5.0	2.5	0.0	
 stephen_tmb_necropolis_1	wh3_main_faction_political_diplomacy_mod_vampiric_undead	building_to_faction_own	10.0	5.0	0.0	
 stephen_tmb_necropolis_1	arkhan_lotd_effect_necromantic_energy_buildings	region_to_region_own	15.0	7.5	0.0	
@@ -89,8 +98,6 @@ wh2_dlc09_tmb_infantry_2	wh2_dlc09_effect_unit_cap_tmb_mon_carrion_0	building_to
 wh2_dlc09_tmb_infantry_2	stephen_cap_grave_guard	building_to_faction_own	1.0	1.0	0.0	IsFactionArkhan
 wh2_dlc09_tmb_infantry_3	wh2_dlc09_effect_unit_cap_tmb_mon_carrion_0	building_to_faction_own	4.0	4.0	0.0	IsFactionArkhan
 wh2_dlc09_tmb_infantry_3	wh2_dlc09_effect_unit_cap_tmb_art_screaming_skull_catapult_0	building_to_faction_own	1.0	1.0	1.0	IsFactionArkhan
-wh2_dlc09_tmb_infantry_3	stephen_cap_grave_guard	building_to_faction_own	2.0	2.0	0.0	IsFactionArkhan
-wh2_dlc09_tmb_infantry_3	stephen_cap_grave_guard_great	building_to_faction_own	1.0	1.0	0.0	IsFactionArkhan
 wh2_dlc09_tmb_cavalry_1	wh2_dlc09_effect_unit_cap_tmb_veh_skeleton_chariot_0	building_to_faction_own	2.0	2.0	0.0	IsFactionArkhan
 wh2_dlc09_tmb_cavalry_2	wh3_main_effect_unit_cap_tmb_chariots_shared_2	building_to_faction_own	2.0	2.0	0.0	IsFactionArkhan
 wh2_dlc09_tmb_cavalry_3	wh3_main_effect_unit_cap_tmb_chariots_shared_2	building_to_faction_own	2.0	2.0	0.0	IsFactionArkhan
