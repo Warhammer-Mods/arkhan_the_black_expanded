@@ -1,6 +1,6 @@
 # Main-mod source policy
 
-The authoritative baseline is Steam Workshop item 2852724610, version 4.0.7 from 8 December 2026, manifest 6537772716110176026. The SHA-256 of arkhan_the_black_expanded.pack is feea858af2033b86be0d59b6b4aa13a1c337e5e4ceca03e4a77fa12b7fff54e4. Use all 722 game files without overlays. Exclude the three RPFM editor metadata entries. See docs/main_pack_baseline.json for the inventory and hashes.
+The authoritative baseline is Steam Workshop item 2852724610, version 4.0.7 from 8 December 2026, manifest 6537772716110176026. The SHA-256 of arkhan_the_black_expanded.pack is feea858af2033b86be0d59b6b4aa13a1c337e5e4ceca03e4a77fa12b7fff54e4. Use all 722 game files with only the Old World starting-centre fix in src/script/campaign/mod/arkhan_land_of_the_dead.lua. Exclude the three RPFM editor metadata entries. See docs/main_pack_baseline.json for the inventory and hashes.
 
 Preserve native LOC and both ColourRGB DB fragments. The other 203 DB fragments are schema-aware TSV exports. The Workshop pack already contains the corrected hidden Nehekhara skill key.
 

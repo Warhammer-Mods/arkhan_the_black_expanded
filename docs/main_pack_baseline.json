@@ -4,7 +4,7 @@
   "input_sha256": "feea858af2033b86be0d59b6b4aa13a1c337e5e4ceca03e4a77fa12b7fff54e4",
   "input_game_files": 722,
   "approved_game_files": 722,
-  "authorised_overlay": null,
+  "authorised_overlay": "Restore map-specific Land of the Dead starting centres for The Old World and Immortal Empires in src/script/campaign/mod/arkhan_land_of_the_dead.lua",
   "editor_metadata_excluded": [
     "dependencies_manager_v2.rpfm_reserved",
     "notes.rpfm_reserved",
@@ -2577,7 +2577,7 @@
       "bytes": 18586,
       "format": "raw",
       "source_path": "src/script/campaign/mod/arkhan_land_of_the_dead.lua",
-      "source_sha256": "6082010a9b14c296c890ebe01e9cdc7775a6e687d06f46cad7fdaac10d52efad"
+      "source_sha256": "a7e8133705652bfa73f3f2165150089f65487216d9dafab49c866dadafea4db7"
     },
     {
       "internal_path": "script/campaign/mod/arkhan_new_army.lua",
