@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-16",
   "baseline_file": "Steam Workshop 2852724610 / arkhan_the_black_expanded.pack",
-  "input_sha256": "feea858af2033b86be0d59b6b4aa13a1c337e5e4ceca03e4a77fa12b7fff54e4",
-  "input_game_files": 722,
-  "approved_game_files": 722,
+  "input_sha256": "87acb6ad38698e9a734dd9ebd6b2d9ebbd366e7f9387c8bfa8ed0a386499b823",
+  "input_game_files": 721,
+  "approved_game_files": 721,
   "authorised_overlay": "Restore map-specific Land of the Dead starting centres for The Old World and Immortal Empires in src/script/campaign/mod/arkhan_land_of_the_dead.lua",
   "editor_metadata_excluded": [
     "dependencies_manager_v2.rpfm_reserved",
@@ -1465,13 +1465,13 @@
     },
     {
       "internal_path": "db/effect_bonus_value_ids_unit_sets_tables/atbe",
-      "sha256": "56af16a6a825fe8a1777eebb8ad576f228c76e8e63af64de51fb888aa3a85489",
-      "bytes": 6092,
+      "sha256": "6b44cfe885ab7a2574b7e4fa225a4152689212f8a1c4171cb2ad7860a8309bd3",
+      "bytes": 6303,
       "format": "TSV",
       "version": 0,
-      "rows": 63,
+      "rows": 66,
       "source_path": "src/db/effect_bonus_value_ids_unit_sets_tables/atbe.tsv",
-      "source_sha256": "1d528b978eeba4a73bd954cf347f7939d4a08b5ed800da08d15a94b3c483076b"
+      "source_sha256": "3fb9c2e3d47e78b9f2c63db1e5e81a499bc613e76cbcb6165d25d357bbdeefa3"
     },
     {
       "internal_path": "db/effect_bonus_value_ids_unit_sets_tables/atbe_caps",
@@ -1565,13 +1565,13 @@
     },
     {
       "internal_path": "db/effect_bonus_value_unit_record_junctions_tables/atbe",
-      "sha256": "bebc1b06ba9f16af6ea9c93a12c38f1828ccfbdac2b279b7dc9f277b3655762e",
-      "bytes": 6045,
+      "sha256": "46da4531d16aa2e7ea7bbbcbf34d23b21184eef425079d13f60babf6b7ab99d4",
+      "bytes": 6133,
       "format": "TSV",
       "version": 0,
-      "rows": 59,
+      "rows": 60,
       "source_path": "src/db/effect_bonus_value_unit_record_junctions_tables/atbe.tsv",
-      "source_sha256": "564a62bc1a7840dd033ff6b4ef3c9aab5d4e455e7c3fc2129842c88a0dd88ed1"
+      "source_sha256": "064195b42aa4ac9701bb4ddb2b7783f4cfbc032afba40d7c7fa1942adb6e00c1"
     },
     {
       "internal_path": "db/effect_bonus_value_unit_set_unit_ability_junctions_tables/atbe",
@@ -1595,7 +1595,7 @@
     },
     {
       "internal_path": "db/effect_bundles_tables/arkhan_lotd",
-      "sha256": "51c71d0245410f7ea28d3e21c404d401542c40372f5a6b7dc19c957e103b37f1",
+      "sha256": "ffcaedbb8740f1f190ff191a16615c7bc2ab876f560108306b70e204bddf66d6",
       "bytes": 498,
       "format": "TSV",
       "version": 4,
@@ -1605,7 +1605,7 @@
     },
     {
       "internal_path": "db/effect_bundles_tables/atbe",
-      "sha256": "22684a96defb4d7bc966ab07821d15f3aded513f2671f8e07f64167b83e81367",
+      "sha256": "010d98d222ba19ad291de042305821ded25ae5ef29182badedcd412dc06b6693",
       "bytes": 182,
       "format": "TSV",
       "version": 4,
@@ -1642,26 +1642,6 @@
       "rows": 1,
       "source_path": "src/db/effects_additional_tooltip_details_tables/atbe.tsv",
       "source_sha256": "2f2bf550143e0b9e1ae270fda5b35da2bf64c744675edbf14016f6c6aca2e377"
-    },
-    {
-      "internal_path": "db/effects_tables/arkhan_black_coach",
-      "sha256": "bedb4a1432516a4e36d7cbbcc5f120ccf64df5a75a2fa22787ad9733a57b25b3",
-      "bytes": 163,
-      "format": "TSV",
-      "version": 0,
-      "rows": 1,
-      "source_path": "src/db/effects_tables/arkhan_black_coach.tsv",
-      "source_sha256": "67d980d198ad0bd068beb16284e93075a6f212fbf7d4d6efcda5bfe902aa73c7"
-    },
-    {
-      "internal_path": "db/effects_tables/arkhan_coven_throne",
-      "sha256": "8477f648a93132588dae1b08d7ec18b7799c859d4f76a363c29fe9504f97771f",
-      "bytes": 164,
-      "format": "TSV",
-      "version": 0,
-      "rows": 1,
-      "source_path": "src/db/effects_tables/arkhan_coven_throne.tsv",
-      "source_sha256": "17005f2a14615b43fe81331fa9c20a6dba5d996a0b02c7dcf7d4e1bd94b538cd"
     },
     {
       "internal_path": "db/effects_tables/arkhan_energy",
@@ -1705,13 +1685,13 @@
     },
     {
       "internal_path": "db/effects_tables/atbe_effects",
-      "sha256": "0c1ed8ce701cd96af740be9c2bd539c2b9ebe17d955452ce8ace11aaf3d8505a",
-      "bytes": 9013,
+      "sha256": "90d9dfdb537ae4766feb3bf8d040b425c8d92458297ca7c1ce3bd39c5d812190",
+      "bytes": 9328,
       "format": "TSV",
       "version": 0,
-      "rows": 97,
+      "rows": 101,
       "source_path": "src/db/effects_tables/atbe_effects.tsv",
-      "source_sha256": "7199aac42ca8229369ab302ec2d735d5d4da396201f3fac0d3aa6e609203aa4c"
+      "source_sha256": "ce9fffd15a11b78fcb46be920c2ec798a608b190f862ece29c891ad9285a6624"
     },
     {
       "internal_path": "db/effects_tables/atbe_traits",
@@ -2204,13 +2184,13 @@
     },
     {
       "internal_path": "db/technologies_tables/atbe",
-      "sha256": "d930fb049c70d42297737e89b88493b5b8d5c6e6873f2b06ef0c4fc112902da2",
-      "bytes": 4028,
+      "sha256": "d99a2d0a2167348ffcaafcfea4421d604419e16e31673bf0b9773ea46640d9af",
+      "bytes": 4018,
       "format": "TSV",
       "version": 7,
       "rows": 35,
       "source_path": "src/db/technologies_tables/atbe.tsv",
-      "source_sha256": "afbc0bcc22fea17243c3ea8551686d0d927660a7fc49c0f1eb3c194b84361060"
+      "source_sha256": "4c00ac7996fe9f9aae86803e2a13410166caaa6c94f247e501f936883221f0f0"
     },
     {
       "internal_path": "db/technology_character_traits_junctions_tables/atbe",
@@ -2224,13 +2204,13 @@
     },
     {
       "internal_path": "db/technology_effects_junction_tables/atbe",
-      "sha256": "dd106989cacccbaad150f18303b186f3c2a99fcc1fe31014f2ae9fe0fea133fe",
-      "bytes": 9424,
+      "sha256": "f9c86e751c0bb89706957d2492e3ea79d599d7aada0bd06e68de6aab05829862",
+      "bytes": 9781,
       "format": "TSV",
       "version": 0,
-      "rows": 91,
+      "rows": 95,
       "source_path": "src/db/technology_effects_junction_tables/atbe.tsv",
-      "source_sha256": "20c8d12e5b188ebe4f247c69e1434fcb8c079352ab303961c09a270d949c1c86"
+      "source_sha256": "2d00c1f311bdffd1816bd0d40d77aa9626265035d5c974aea0c46d8e3564030a"
     },
     {
       "internal_path": "db/technology_node_links_tables/atbe",
@@ -2454,13 +2434,13 @@
     },
     {
       "internal_path": "db/unit_set_to_unit_junctions_tables/atbe",
-      "sha256": "d7b380b9afcf75eb7997f8fbbdfa3a9e8930690f7cfce1a29f027d85660e9008",
-      "bytes": 37943,
+      "sha256": "25606c0ac078048e891ef57caed695dacffb888b78be1485c8b922468df91c74",
+      "bytes": 38011,
       "format": "TSV",
       "version": 1,
-      "rows": 552,
+      "rows": 553,
       "source_path": "src/db/unit_set_to_unit_junctions_tables/atbe.tsv",
-      "source_sha256": "24467aec613cbf0152332a63aebe6dec179ea92aefc2e38a6939c50cf87a59ef"
+      "source_sha256": "c09f2eeec1bd16890b125cbc1f66827fd95f8369e7553d75f7b6fed0376105a7"
     },
     {
       "internal_path": "db/unit_set_unit_ability_junctions_tables/atbe",
@@ -2843,13 +2823,13 @@
     },
     {
       "internal_path": "text/db/atbe_effects__.loc",
-      "sha256": "4642d4c03d099ea9bcef99dad2f7922ac344f4126601c7be2d780bea9ea82e4d",
-      "bytes": 30977,
+      "sha256": "ed20da6471b26079e4c5bb1495aa2bf7e525ec2399e37e5300e8b0654e8f03e5",
+      "bytes": 31661,
       "format": "native LOC",
       "version": 1,
-      "rows": 131,
+      "rows": 135,
       "source_path": "src/text/db/atbe_effects__.loc",
-      "source_sha256": "4642d4c03d099ea9bcef99dad2f7922ac344f4126601c7be2d780bea9ea82e4d"
+      "source_sha256": "ed20da6471b26079e4c5bb1495aa2bf7e525ec2399e37e5300e8b0654e8f03e5"
     },
     {
       "internal_path": "text/db/atbe_effects_additional_tooltip_details__.loc",
@@ -2923,13 +2903,13 @@
     },
     {
       "internal_path": "text/db/atbe_technologies__.loc",
-      "sha256": "f185a3b89192a17027240e7cad0e11f973be046d6eeb4a7aa46d3afc47a3c5c2",
-      "bytes": 19619,
+      "sha256": "76edcc857ae71d6e1271ab9ae504e3d1adbb8663b31e1596c8f3d774c5fbe011",
+      "bytes": 20597,
       "format": "native LOC",
       "version": 1,
-      "rows": 99,
+      "rows": 103,
       "source_path": "src/text/db/atbe_technologies__.loc",
-      "source_sha256": "f185a3b89192a17027240e7cad0e11f973be046d6eeb4a7aa46d3afc47a3c5c2"
+      "source_sha256": "76edcc857ae71d6e1271ab9ae504e3d1adbb8663b31e1596c8f3d774c5fbe011"
     },
     {
       "internal_path": "text/db/atbe_technology_ui_tabs__.loc",
@@ -3212,6 +3192,14 @@
       "format": "raw",
       "source_path": "src/ui/campaign ui/technologies/arkhan_tech_undying_masses.png",
       "source_sha256": "dddff4d01ea03fffa81338950a2a5b0b9a626b99f75ee5b4a5a7917c8d0d298e"
+    },
+    {
+      "internal_path": "ui/campaign ui/technologies/arkhan_tech_unquiet_spirits.png",
+      "format": "raw",
+      "source_path": "src/ui/campaign ui/technologies/arkhan_tech_unquiet_spirits.png",
+      "sha256": "5fa60c96699885ffa9c95dbe92e963aa861e9f672c44587189e6f0e8b0684ffa",
+      "bytes": 10441,
+      "source_sha256": "5fa60c96699885ffa9c95dbe92e963aa861e9f672c44587189e6f0e8b0684ffa"
     },
     {
       "internal_path": "ui/campaign ui/technologies/arkhan_wh3_dlc26_tech_tmb_times_gone_by.png",
@@ -6266,6 +6254,6 @@
     "xereus_tmb_veh_black_coach",
     "xereus_tmb_veh_coven_throne"
   ],
-  "workshop_manifest": "6537772716110176026",
-  "version": "4.0.7"
+  "workshop_manifest": "4835756127386140846",
+  "version": "4.0.8"
 }

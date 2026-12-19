@@ -97,3 +97,7 @@ stephen_enable_bound_gaze_of_nagash	spell_ability.png	600		battle	true
 stephen_weapon_strength_vampiric_units	weapon_damage.png	461	weapon_damage.png	battle	true
 stephen_battle_healing_cap_arkhan_lords	health_character.png	101	health_character.png	battle	true
 stephen_perfect_vigour_skeletons_zombies	attribute_fatigue_immune.png	620	attribute_fatigue_immune.png	battle	true
+stephen_speed_mournguls	battle_movement.png	421	battle_movement.png	battle	true
+stephen_charge_bonus_mournguls	charge.png	501	charge.png	battle	true
+stephen_armour_mournguls	armour.png	401	armour.png	battle	true
+stephen_battle_healing_cap_mournguls	health_character.png	101	health_character.png	battle	true

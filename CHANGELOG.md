@@ -1,5 +1,10 @@
 # Changelog
 
+## [4.0.8] - 2026-12-16
+
+- Sync Stephen’s Workshop fix for both Mourngul technologies, including their effects, localisation and icon assignments.
+- Preserve the Immortal Empires / The Old World starting-centre overlay. No submods changed.
+
 ## [4.0.5] - 2026-10-22
 
 ### Added
