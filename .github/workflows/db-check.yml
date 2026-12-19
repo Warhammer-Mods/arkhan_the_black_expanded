@@ -26,6 +26,10 @@ jobs:
           cd "$CHECK_SOURCE_ROOT"
           python3 "$checker"
 
+      - name: Check mod descriptions and local links
+        if: ${{ inputs.source_root == '' || inputs.source_root == 'src' }}
+        run: python3 .github/scripts/check_docs.py
+
       - name: Verify approved main-pack inventory
         if: ${{ inputs.source_root == '' || inputs.source_root == 'src' }}
         run: python3 .github/scripts/check_main_inventory.py

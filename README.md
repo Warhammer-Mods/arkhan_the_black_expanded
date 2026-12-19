@@ -1,46 +1,143 @@
 # Arkhan the Black: Expanded
 
-Version: **4.0.5** | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2852724610)
+**Workshop 4.0.8** · [Subscribe on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2852724610) · [Changelog](CHANGELOG.md) · [Report a bug](#bug-reports-and-credits)
 
 [![Build main mod and submods](https://github.com/Warhammer-Mods/arkhan_the_black_expanded/actions/workflows/packfile.yml/badge.svg)](https://github.com/Warhammer-Mods/arkhan_the_black_expanded/actions/workflows/packfile.yml)
 
-This is the vanilla version of Arkhan the Black: Expanded for Total War: Warhammer III.
+Lead the Followers of Nagash in *Total War: WARHAMMER III*. Arkhan can raise an army of Tomb Kings constructs and Vampire Counts infantry, recruit new Lords and Heroes, and spread the Land of the Dead beyond his starting province.
 
-This mod adds new technologies, skills and abilities to Lords and Heroes. Arkhan also has his own variants of the vanilla Tomb Kings units, with unique unit cards and a mirrored Realm of Souls ability with a different visual effect. New buildings allow recruitment of additional units not found among the other Tomb Kings factions.
+**What's in this build?** Workshop 4.0.8 fixes the effects, text and icons for both Mourngul technologies. The GitHub build also includes a [starting settlement fix for The Old World](docs/old_world_compatibility.md).
+
+## Getting started
+
+Subscribe on Steam and enable **Arkhan the Black: Expanded** in the launcher. To try the GitHub build, download the main mod from the **Artifacts** section of a successful [build run](https://github.com/Warhammer-Mods/arkhan_the_black_expanded/actions/workflows/packfile.yml). Extract the pack into the game's `data` folder and enable only one copy of the main mod.
+
+Arkhan starts a new campaign with a custom Tomb Herald. Existing campaigns keep their heroes. To recruit Mournguls, upgrade Arkhan's Burial Mound to tier 2 or higher.
 
 ## Land of the Dead
 
-- Arkhan can now spread the Land of the Dead by building Necropolises and using the Ritual of Undeath to devastate provinces.
-- Necropolises give their province and neighbouring provinces access to Necromantic Energy. Arkhan earns it from buildings and battles, and has his own supply, separate from Nagash's.
-- The Ritual of Undeath costs 500 Necromantic Energy. Arkhan uses Wizard Caliph's Palace instead of the Black Pyramid to begin spreading the Land of the Dead.
-- You can keep track of your energy and Necropolis limit in the top bar, and see energy in the province panel. These displays also update when you load a save.
-- You start with a limit of one Necropolis and gain another for every three devastated provinces, plus any bonuses. You can build above the limit, but each extra Necropolis cuts energy income by 10%, up to 100%.
+Your first Necropolis depends on the campaign map. The GitHub build checks which settlements exist, so it can also recognise The Old World when it uses the Immortal Empires campaign name.
 
-## Other additions
+| Campaign | Starting Necropolis |
+| --- | --- |
+| Immortal Empires | Wizard Caliph's Palace |
+| The Old World | Black Tower of Arkhan |
 
-- Arkhan starts new campaigns with the custom Tomb Herald in place of the original hero. The replacement requests level one; existing campaigns keep their heroes.
-- Updated Arkhan-themed unit cards, a purple technology tab and tooltips written for Arkhan give the interface a consistent look. The icons retain their original in-game size.
-- The custom Necromantic Energy overlay is hidden on settlement map labels, matching Nagash.
+- **Expand the network.** Build a Burial Mound in a provincial capital to extend the network to its province and neighbouring provinces.
+- **Gather Necromantic Energy.** Buildings and battles supply Arkhan's own reserve, separate from Nagash's. Check the top bar for energy and the Necropolis limit, or open a province panel to see local energy.
+- **Devastate provinces.** The Ritual of Undeath costs **500 Necromantic Energy**. Every three devastated provinces raise your Necropolis limit by one.
+- **Manage the limit.** You start with one Necropolis slot before bonuses. Each extra Necropolis above the limit reduces energy income by 10%, up to 100%.
 
-## Units
+## Unit gallery
 
-<img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_inf_skeleton_warriors.png" alt="Skeleton Warriors" title="Skeleton Warriors" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_inf_skeleton_spearmen.png" alt="Skeleton Spearmen" title="Skeleton Spearmen" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_inf_skeleton_archers.png" alt="Skeleton Archers" title="Skeleton Archers" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_inf_nehekhara_warriors.png" alt="Nehekhara Warriors" title="Nehekhara Warriors" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_inf_tomb_guard.png" alt="Tomb Guard" title="Tomb Guard" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_inf_tomb_guard_halberd.png" alt="Tomb Guard (Halberds)" title="Tomb Guard (Halberds)" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_art_screaming_skull_catapult.png" alt="Screaming Skull Catapult" title="Screaming Skull Catapult" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_mon_ushabti.png" alt="Ushabti" title="Ushabti" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_mon_ushabti_great.png" alt="Ushabti (Great Bows)" title="Ushabti (Great Bows)" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_cav_necropolis_knights_1.png" alt="Necropolis Knights" title="Necropolis Knights" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_cav_necropolis_knights_2.png" alt="Necropolis Knights (Halberds)" title="Necropolis Knights (Halberds)" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_mon_tomb_scorpion.png" alt="Tomb Scorpion" title="Tomb Scorpion" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_mon_necrosphinx.png" alt="Necrosphinx" title="Necrosphinx" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_mon_heirotitan.png" alt="Hierotitan" title="Hierotitan" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_mon_khemrian_warsphinx.png" alt="Khemrian Warsphinx" title="Khemrian Warsphinx" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_inf_grave_guard.png" alt="Grave Guard" title="Grave Guard" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_inf_grave_guard_great.png" alt="Grave Guard (Great Weapons)" title="Grave Guard (Great Weapons)" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_inf_nagashizzar_guard.png" alt="Nagashizzar Guard" title="Nagashizzar Guard" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/wh2_dlc09_tmb_inf_cairn_wraiths.png" alt="Cairn Wraiths" title="Cairn Wraiths" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/wh2_dlc09_tmb_cav_hexwraiths.png" alt="Hexwraiths" title="Hexwraiths" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_veh_mortis_engine.png" alt="Mortis Engine" title="Mortis Engine" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/wh2_dlc09_tmb_crypt_ghouls.png" alt="Crypt Ghouls" title="Crypt Ghouls" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/wh2_dlc09_tmb_mon_crypt_horrors.png" alt="Crypt Horrors" title="Crypt Horrors" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/wh2_dlc09_tmb_dire_wolves.png" alt="Dire Wolves" title="Dire Wolves" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/wh2_dlc09_tmb_fell_bats.png" alt="Fell Bats" title="Fell Bats" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_mon_terrorgheist.png" alt="Terrorgheist" title="Terrorgheist" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_mon_zombie_dragon.png" alt="Zombie Dragon" title="Zombie Dragon" />
+Some units appear through summons. Recruitment depends on buildings, technologies and campaign conditions.
 
-## Expanded unit gallery
+### Tomb Kings
 
-Additional cards from the current mod include Spirit Hosts, Morghast Archai, Morghast Harbingers, Carrion, Casket of Souls, Nehekhara Horsemen, Skeleton Horse Archers, Wights of Stonewrath Tarn (Grave Guard), Zombies, Bone Giant, Khemric Titan, Sepulchral Stalkers, Skeleton Chariots, Skeleton Archer Chariots, Skeleton Horsemen. Some cards are for summoned units; recruitment and access follow their in-game requirements.
+<p>
+  <img src="docs/images/units/xereus_tmb_inf_skeleton_warriors.png" alt="Skeleton Warriors" title="Skeleton Warriors" />
+  <img src="docs/images/units/xereus_tmb_inf_skeleton_spearmen.png" alt="Skeleton Spearmen" title="Skeleton Spearmen" />
+  <img src="docs/images/units/xereus_tmb_inf_skeleton_archers.png" alt="Skeleton Archers" title="Skeleton Archers" />
+  <img src="docs/images/units/xereus_tmb_inf_nehekhara_warriors.png" alt="Nehekhara Warriors" title="Nehekhara Warriors" />
+  <img src="docs/images/units/xereus_tmb_inf_tomb_guard.png" alt="Tomb Guard" title="Tomb Guard" />
+  <img src="docs/images/units/xereus_tmb_inf_tomb_guard_halberd.png" alt="Tomb Guard (Halberds)" title="Tomb Guard (Halberds)" />
+  <img src="docs/images/units/xereus_tmb_art_screaming_skull_catapult.png" alt="Screaming Skull Catapult" title="Screaming Skull Catapult" />
+  <img src="docs/images/units/xereus_tmb_mon_ushabti.png" alt="Ushabti" title="Ushabti" />
+  <img src="docs/images/units/xereus_tmb_mon_ushabti_great.png" alt="Ushabti (Great Bows)" title="Ushabti (Great Bows)" />
+  <img src="docs/images/units/xereus_tmb_cav_necropolis_knights_1.png" alt="Necropolis Knights" title="Necropolis Knights" />
+  <img src="docs/images/units/xereus_tmb_cav_necropolis_knights_2.png" alt="Necropolis Knights (Halberds)" title="Necropolis Knights (Halberds)" />
+  <img src="docs/images/units/xereus_tmb_mon_tomb_scorpion.png" alt="Tomb Scorpion" title="Tomb Scorpion" />
+  <img src="docs/images/units/xereus_tmb_mon_necrosphinx.png" alt="Necrosphinx" title="Necrosphinx" />
+  <img src="docs/images/units/xereus_tmb_mon_heirotitan.png" alt="Hierotitan" title="Hierotitan" />
+  <img src="docs/images/units/xereus_tmb_mon_khemrian_warsphinx.png" alt="Khemrian Warsphinx" title="Khemrian Warsphinx" />
+</p>
 
-<img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/wh2_dlc09_tmb_inf_spirit_host.png" alt="Spirit Hosts" title="Spirit Hosts" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/wh2_dlc09_tmb_mon_morghast_archai.png" alt="Morghast Archai" title="Morghast Archai" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/wh2_dlc09_tmb_mon_morghast_harbingers.png" alt="Morghast Harbingers" title="Morghast Harbingers" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_carrion.png" alt="Carrion" title="Carrion" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_casket_souls.png" alt="Casket of Souls" title="Casket of Souls" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_cav_nehekhara_horsemen.png" alt="Nehekhara Horsemen" title="Nehekhara Horsemen" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_cav_skeleton_horsemen_archers.png" alt="Skeleton Horse Archers" title="Skeleton Horse Archers" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_inf_stonewrath_guard.png" alt="Wights of Stonewrath Tarn (Grave Guard)" title="Wights of Stonewrath Tarn (Grave Guard)" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_inf_zmb.png" alt="Zombies" title="Zombies" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_mon_bone_giant.png" alt="Bone Giant" title="Bone Giant" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_mon_khemric_titan.png" alt="Khemric Titan" title="Khemric Titan" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_mon_sepulchral_stalkers.png" alt="Sepulchral Stalkers" title="Sepulchral Stalkers" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_skeleton_chariot.png" alt="Skeleton Chariots" title="Skeleton Chariots" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_skeleton_chariot_archers.png" alt="Skeleton Archer Chariots" title="Skeleton Archer Chariots" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/units/xereus_tmb_skeleton_horsemen.png" alt="Skeleton Horsemen" title="Skeleton Horsemen" /><img src="docs/images/units/wh2_dlc11_cst_mournguls.png" alt="Mourngul" title="Mourngul" />
+### Undead allies and monsters
+
+<p>
+  <img src="docs/images/units/xereus_tmb_inf_grave_guard.png" alt="Grave Guard" title="Grave Guard" />
+  <img src="docs/images/units/xereus_tmb_inf_grave_guard_great.png" alt="Grave Guard (Great Weapons)" title="Grave Guard (Great Weapons)" />
+  <img src="docs/images/units/xereus_tmb_inf_nagashizzar_guard.png" alt="Nagashizzar Guard" title="Nagashizzar Guard" />
+  <img src="docs/images/units/wh2_dlc09_tmb_inf_cairn_wraiths.png" alt="Cairn Wraiths" title="Cairn Wraiths" />
+  <img src="docs/images/units/wh2_dlc09_tmb_cav_hexwraiths.png" alt="Hexwraiths" title="Hexwraiths" />
+  <img src="docs/images/units/xereus_tmb_veh_mortis_engine.png" alt="Mortis Engine" title="Mortis Engine" />
+  <img src="docs/images/units/wh2_dlc09_tmb_crypt_ghouls.png" alt="Crypt Ghouls" title="Crypt Ghouls" />
+  <img src="docs/images/units/wh2_dlc09_tmb_mon_crypt_horrors.png" alt="Crypt Horrors" title="Crypt Horrors" />
+  <img src="docs/images/units/wh2_dlc09_tmb_dire_wolves.png" alt="Dire Wolves" title="Dire Wolves" />
+  <img src="docs/images/units/wh2_dlc09_tmb_fell_bats.png" alt="Fell Bats" title="Fell Bats" />
+  <img src="docs/images/units/xereus_tmb_mon_terrorgheist.png" alt="Terrorgheist" title="Terrorgheist" />
+  <img src="docs/images/units/xereus_tmb_mon_zombie_dragon.png" alt="Zombie Dragon" title="Zombie Dragon" />
+  <img src="docs/images/units/wh2_dlc11_cst_mournguls.png" alt="Mournguls" title="Mournguls" />
+</p>
+
+### Additional units and summons
+
+<p>
+  <img src="docs/images/units/wh2_dlc09_tmb_inf_spirit_host.png" alt="Spirit Hosts" title="Spirit Hosts" />
+  <img src="docs/images/units/wh2_dlc09_tmb_mon_morghast_archai.png" alt="Morghast Archai" title="Morghast Archai" />
+  <img src="docs/images/units/wh2_dlc09_tmb_mon_morghast_harbingers.png" alt="Morghast Harbingers" title="Morghast Harbingers" />
+  <img src="docs/images/units/xereus_tmb_carrion.png" alt="Carrion" title="Carrion" />
+  <img src="docs/images/units/xereus_tmb_casket_souls.png" alt="Casket of Souls" title="Casket of Souls" />
+  <img src="docs/images/units/xereus_tmb_cav_nehekhara_horsemen.png" alt="Nehekhara Horsemen" title="Nehekhara Horsemen" />
+  <img src="docs/images/units/xereus_tmb_cav_skeleton_horsemen_archers.png" alt="Skeleton Horse Archers" title="Skeleton Horse Archers" />
+  <img src="docs/images/units/xereus_tmb_inf_stonewrath_guard.png" alt="Wights of Stonewrath Tarn (Grave Guard)" title="Wights of Stonewrath Tarn (Grave Guard)" />
+  <img src="docs/images/units/xereus_tmb_inf_zmb.png" alt="Zombies" title="Zombies" />
+  <img src="docs/images/units/xereus_tmb_mon_bone_giant.png" alt="Bone Giant" title="Bone Giant" />
+  <img src="docs/images/units/xereus_tmb_mon_khemric_titan.png" alt="Khemric Titan" title="Khemric Titan" />
+  <img src="docs/images/units/xereus_tmb_mon_sepulchral_stalkers.png" alt="Sepulchral Stalkers" title="Sepulchral Stalkers" />
+  <img src="docs/images/units/xereus_tmb_skeleton_chariot.png" alt="Skeleton Chariots" title="Skeleton Chariots" />
+  <img src="docs/images/units/xereus_tmb_skeleton_chariot_archers.png" alt="Skeleton Archer Chariots" title="Skeleton Archer Chariots" />
+  <img src="docs/images/units/xereus_tmb_skeleton_horsemen.png" alt="Skeleton Horsemen" title="Skeleton Horsemen" />
+</p>
+
+[Download the 2× unit card artwork](docs/downloads/arkhan_unit_cards_2x.zip) (120 × 260 pixels).
 
 ## Lords and Heroes
 
-The current character gallery includes Tomb Kings, a Strigoi Ghoul King, Necrarch and Lahmian Vampire Lords, Liche High Priests, Liche Priests, Tomb Princes, Necrotects and the custom Tomb Herald.
+<p>
+  <img src="docs/images/characters/stephen_ch_ghoul_king_campaign_01.png" alt="Strigoi Ghoul King" title="Strigoi Ghoul King" />
+  <img src="docs/images/characters/stephen_ch_tomb_king_campaign_01_0.png" alt="Tomb King" title="Tomb King" />
+  <img src="docs/images/characters/stephen_ch_tomb_king_campaign_02_0.png" alt="Tomb King" title="Tomb King" />
+  <img src="docs/images/characters/stephen_ch_tomb_king_campaign_03_0.png" alt="Tomb King" title="Tomb King" />
+  <img src="docs/images/characters/stephen_ch_tomb_king_campaign_04_0.png" alt="Tomb King" title="Tomb King" />
+  <img src="docs/images/characters/stephen_ch_tomb_king_campaign_05_0.png" alt="Tomb King" title="Tomb King" />
+  <img src="docs/images/characters/stephen_tmb_cha_tomb_herald.png" alt="Tomb Herald" title="Tomb Herald" />
+  <img src="docs/images/characters/tmb_cha_liche_priest_vampire_1.png" alt="Liche Priest (Vampires)" title="Liche Priest (Vampires)" />
+  <img src="docs/images/characters/tmb_cha_liche_priest_vampire_2.png" alt="Liche Priest (Vampires)" title="Liche Priest (Vampires)" />
+  <img src="docs/images/characters/tmb_cha_liche_priest_vampire_3.png" alt="Liche Priest (Vampires)" title="Liche Priest (Vampires)" />
+  <img src="docs/images/characters/tmb_cha_liche_priest_vampire_4.png" alt="Liche Priest (Vampires)" title="Liche Priest (Vampires)" />
+  <img src="docs/images/characters/tmb_cha_liche_priest_vampire_5.png" alt="Liche Priest (Vampires)" title="Liche Priest (Vampires)" />
+  <img src="docs/images/characters/tmb_cha_necrotect_1.png" alt="Necrotect" title="Necrotect" />
+  <img src="docs/images/characters/tmb_cha_necrotect_2.png" alt="Necrotect" title="Necrotect" />
+  <img src="docs/images/characters/tmb_cha_necrotect_3.png" alt="Necrotect" title="Necrotect" />
+  <img src="docs/images/characters/tmb_cha_necrotect_4.png" alt="Necrotect" title="Necrotect" />
+  <img src="docs/images/characters/tmb_cha_tomb_prince_1.png" alt="Tomb Prince" title="Tomb Prince" />
+  <img src="docs/images/characters/tmb_cha_tomb_prince_2.png" alt="Tomb Prince" title="Tomb Prince" />
+  <img src="docs/images/characters/tmb_cha_tomb_prince_3.png" alt="Tomb Prince" title="Tomb Prince" />
+  <img src="docs/images/characters/tmb_cha_tomb_prince_4.png" alt="Tomb Prince" title="Tomb Prince" />
+  <img src="docs/images/characters/tmb_cha_tomb_prince_5.png" alt="Tomb Prince" title="Tomb Prince" />
+  <img src="docs/images/characters/arkhan_necrarch_vampire_lord.png" alt="Necrarch Vampire Lord" title="Necrarch Vampire Lord" />
+  <img src="docs/images/characters/arkhan_lahmian_vampire_lord.png" alt="Lahmian Vampire Lord" title="Lahmian Vampire Lord" />
+  <img src="docs/images/characters/arkhan_liche_high_priest_death.png" alt="Liche High Priest (Death)" title="Liche High Priest (Death)" />
+  <img src="docs/images/characters/arkhan_liche_high_priest_undeath.png" alt="Liche High Priest (Undeath)" title="Liche High Priest (Undeath)" />
+  <img src="docs/images/characters/arkhan_liche_high_priest_nehekhara.png" alt="Liche High Priest (Nehekhara)" title="Liche High Priest (Nehekhara)" />
+  <img src="docs/images/characters/arkhan_liche_high_priest_light.png" alt="Liche High Priest (Light)" title="Liche High Priest (Light)" />
+  <img src="docs/images/characters/arkhan_tomb_herald_variant_2.png" alt="Tomb Herald" title="Tomb Herald" />
+  <img src="docs/images/characters/arkhan_tomb_herald_variant_3.png" alt="Tomb Herald" title="Tomb Herald" />
+</p>
 
-<img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/characters/stephen_ch_ghoul_king_campaign_01.png" alt="Strigoi Ghoul King" title="Strigoi Ghoul King" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/characters/stephen_ch_tomb_king_campaign_01_0.png" alt="Tomb King" title="Tomb King" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/characters/stephen_ch_tomb_king_campaign_02_0.png" alt="Tomb King" title="Tomb King" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/characters/stephen_ch_tomb_king_campaign_03_0.png" alt="Tomb King" title="Tomb King" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/characters/stephen_ch_tomb_king_campaign_04_0.png" alt="Tomb King" title="Tomb King" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/characters/stephen_ch_tomb_king_campaign_05_0.png" alt="Tomb King" title="Tomb King" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/characters/stephen_tmb_cha_tomb_herald.png" alt="Tomb Herald" title="Tomb Herald" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/characters/tmb_cha_liche_priest_vampire_1.png" alt="Liche Priest (Vampires)" title="Liche Priest (Vampires)" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/characters/tmb_cha_liche_priest_vampire_2.png" alt="Liche Priest (Vampires)" title="Liche Priest (Vampires)" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/characters/tmb_cha_liche_priest_vampire_3.png" alt="Liche Priest (Vampires)" title="Liche Priest (Vampires)" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/characters/tmb_cha_liche_priest_vampire_4.png" alt="Liche Priest (Vampires)" title="Liche Priest (Vampires)" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/characters/tmb_cha_liche_priest_vampire_5.png" alt="Liche Priest (Vampires)" title="Liche Priest (Vampires)" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/characters/tmb_cha_necrotect_1.png" alt="Necrotect" title="Necrotect" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/characters/tmb_cha_necrotect_2.png" alt="Necrotect" title="Necrotect" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/characters/tmb_cha_necrotect_3.png" alt="Necrotect" title="Necrotect" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/characters/tmb_cha_necrotect_4.png" alt="Necrotect" title="Necrotect" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/characters/tmb_cha_tomb_prince_1.png" alt="Tomb Prince" title="Tomb Prince" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/characters/tmb_cha_tomb_prince_2.png" alt="Tomb Prince" title="Tomb Prince" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/characters/tmb_cha_tomb_prince_3.png" alt="Tomb Prince" title="Tomb Prince" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/characters/tmb_cha_tomb_prince_4.png" alt="Tomb Prince" title="Tomb Prince" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/characters/tmb_cha_tomb_prince_5.png" alt="Tomb Prince" title="Tomb Prince" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/characters/arkhan_necrarch_vampire_lord.png" alt="Necrarch Vampire Lord" title="Necrarch Vampire Lord" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/characters/arkhan_lahmian_vampire_lord.png" alt="Lahmian Vampire Lord" title="Lahmian Vampire Lord" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/characters/arkhan_liche_high_priest_death.png" alt="Liche High Priest (Death)" title="Liche High Priest (Death)" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/characters/arkhan_liche_high_priest_undeath.png" alt="Liche High Priest (Undeath)" title="Liche High Priest (Undeath)" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/characters/arkhan_liche_high_priest_nehekhara.png" alt="Liche High Priest (Nehekhara)" title="Liche High Priest (Nehekhara)" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/characters/arkhan_liche_high_priest_light.png" alt="Liche High Priest (Light)" title="Liche High Priest (Light)" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/characters/arkhan_tomb_herald_variant_2.png" alt="Tomb Herald" title="Tomb Herald" /><img src="https://raw.githubusercontent.com/Warhammer-Mods/arkhan_the_black_expanded/develop/docs/images/characters/arkhan_tomb_herald_variant_3.png" alt="Tomb Herald" title="Tomb Herald" />
+The gallery includes alternative Tomb Herald artwork. The in-game card assignment is unchanged.
 
-Additional Tomb Herald cards are included as alternative artwork; the existing in-game card assignment is retained.
+## Optional submods
 
-## Submods
+| Included in the GitHub build | Purpose |
+| --- | --- |
+| [Black Arts](submods/arkhan_black_arts/README.md) | Test energy-funded research and a recurring rite. |
+| [Path of the Daemon Prince UI compatibility](submods/arkhan_daemon_prince_ui_compat/README.md) | Restore the Daemon Prince panel when using both mods. |
+| [Arkhan Stands Alone](submods/arkhan_keep_ai_independent/README.md) | Prevent Nagash from confederating AI-controlled Arkhan. |
+| [Radious sandy cards](submods/arkhan_radious/README.md) | Use sandy unit and character cards with Radious and the main mod. |
+
+### Related Steam Workshop pages
 
 - [Lore of Vampires](https://steamcommunity.com/sharedfiles/filedetails/?id=2854667379)
 - [Lore of Undeath](https://steamcommunity.com/sharedfiles/filedetails/?id=3810060868)
@@ -58,35 +155,23 @@ I'd also like to say a big thank you to everyone who has helped me over the year
 
 All images and assets used on this page are the property of Creative Assembly.
 
-## Source, maintenance and validation
+## Building and testing
 
-The current building, unit, skill, animation, model and visual-effect sources from the supplied mod pack are merged with the Land of the Dead additions. Superseded 2022 tables and assets were removed to avoid duplicate definitions.
+The [source inventory](docs/main_pack_baseline.json) tracks the Workshop pack and the Old World Lua change. Import the contents of `src/` into RPFM for Warhammer III. Each submod has its own `submods/<name>/src/` directory. Pack paths should start with game folders such as `db/`, `script/` and `ui/`.
 
-- Arkhan's building income, battle rewards, campaign groups and ritual spending use his separate resource. Save migration separates the old campaign-group link without modifying Nagash's reserve.
-- Building context conditions recognise Arkhan's custom devastation effect bundle. Necropolis data refreshes after construction, demolition, faction turns and save loading. Dedicated localisation retains the localisation calls and escaped tooltip line breaks.
-- Added DB fragment names do not end in numbers. Tables use RPFM TSV exports; the faction-colour compatibility table and four custom localisation files retain native binary data to preserve their values and escaped text.
-- GitHub workflows are maintained within this repository and use current Node 24 actions, read-only permissions, timeouts and cancellation of superseded runs.
-- CI validates database and localisation exports, checks campaign Lua scripts, and builds a downloadable pack containing only game asset folders. Lua warnings are reported but remain nonblocking; lint errors fail the check.
+[GitHub Actions](.github/workflows/packfile.yml) checks Lua and database exports, then builds the main mod and four submods with [RPFM Server](.github/workflows/packfile-build.yml). The builder reopens each pack to check its contents and decode database and localisation files.
 
-The main mod game files live in `src/`; tooling and documentation stay at the repository root, and each submod keeps its game files in `submods/<name>/src/`. Import the contents of `src/` so pack paths begin with `db/`, `script/`, `ui/`, etc., without a `src/` prefix. CI builds and validates the main mod from `src/`.
+Run these checks from the repository root with Python 3 and Lua 5.1.
 
-Import the source with RPFM configured for Total War: Warhammer III. Download automated builds from the **Artifacts** section of a successful [Build Packfile run](https://github.com/Warhammer-Mods/arkhan_the_black_expanded/actions/workflows/packfile.yml).
+```sh
+python3 .github/scripts/check_docs.py
+python3 .github/scripts/check_main_inventory.py
+python3 .github/scripts/check_research_tooltip.py
+(cd src && python3 ../.github/scripts/check_tsv.py)
+lua5.1 .github/tests/arkhan_lotd_maps.lua
+python3 -m unittest discover -s .github/tests -p "test_build_pack_server.py"
+```
 
-CI uses [RPFM Server 5.3.4](https://github.com/Frodo45127/rpfm/releases/tag/v5.3.4) with its matching pinned Docker action and schema. The action downloads the verified public GHCR image by its immutable digest using the release metadata; consumer jobs no longer compile the server or require registry login. The pack builder uses server API v2, waits for schema-loading jobs, and reopens the saved pack to verify its complete paginated inventory and decode every DB/LOC file, including native binaries. Run the client regression checks with `python3 -m unittest discover -s .github/tests -p "test_build_pack_server.py"`.
+The map tests simulate both campaigns. Live testing on The Old World and multiplayer synchronisation still need confirmation.
 
-Local validation covers pack integrity, source-table round trips, resource/cost links, UI XML, Lua syntax, separate-pool migration and save-load refresh. The starting-hero replacement has been confirmed in game; the level-one adjustment and multiplayer behaviour still need an in-game check. Campaign changes do not depend on local UI/player state, but multiplayer desynchronisation safety is not yet confirmed.
-
-The complete, ready-to-paste Steam Workshop description (including Khemric Titan and Spirit Hosts, with small feathered unit cards and a Lords and Heroes gallery) is maintained in [docs/steam-workshop-description.txt](docs/steam-workshop-description.txt).
-
-Separate [2x unit-card PNGs](docs/downloads/arkhan_unit_cards_2x.zip) are available at 120x260, with the transparent edges from the supplied reference. The larger cards are also included under `ui/units/infopics`, using matching unit filenames. The files in `ui/units/icons` keep their current size and edges.
-
-## Optional test add-ons
-
-[Black Arts](submods/arkhan_black_arts/README.md) adds energy-funded research and a recurring rite. Its separate test pack is built by the **Build main mod and submods** workflow. Technology layout, regional research costs, TKE compatibility and multiplayer require in-game testing.
-
-
-[Radious sandy cards](submods/arkhan_radious/README.md) provides a replacement Radious compatibility submod with sandy unit and character cards in both sizes. Its pack is built by the same queued workflow; the main mod and Radious remain required.
-
-Land of the Dead resolves its starting centre for both Immortal Empires and The Old World. See [map compatibility and validation](docs/old_world_compatibility.md); live Old World testing is still required.
-
-The current main-pack basis is the user-supplied October 31 pack. Standalone Black Coach and Coven Throne units are removed. See the [baseline comparison and retained leftovers](docs/baselines/2026-10-31.md) before reviewing a rebuilt pack.
+The [Steam Workshop description](docs/steam-workshop-description.txt) uses Steam formatting and public image URLs.

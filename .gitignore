@@ -43,3 +43,6 @@ luac.out
 .install
 .lua
 .luarocks
+
+# Python validation scripts
+__pycache__/
